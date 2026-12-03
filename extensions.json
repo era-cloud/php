@@ -45,7 +45,7 @@
   },
   "swow/swow-extension": {
     "rc": {
-      "ref": "dev-develop#dd7b438a85119c22f0be4ca071b895ed735d2ecf",
+      "ref": "dev-develop#0f736c3e78585fb85b2ff7860f17483eafcd1505",
       "version": "v2.0.0-alpha.3"
     },
     "stable": {
