@@ -25,8 +25,8 @@
   },
   "phpredis/phpredis": {
     "rc": {
-      "ref": "dev-develop#d774b10f57fc0031ff2076fe195c7b1431f3e073",
-      "version": "6.4.0RC2"
+      "ref": "dev-develop#a56db95f3b6add7180ae810f9d2aa1754b9f6426",
+      "version": "6.4.0RC3"
     },
     "stable": {
       "ref": "dev-develop#df4fab2de7fc327c54c94a13af2b9542e4fbd720",
