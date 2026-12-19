@@ -21,7 +21,7 @@ jq -r --arg re "$tag_re" '
   | select((.metadata.container.tags // []) as $tags
       | ($tags | length) > 0
       and all($tags[]; test($re)))
-  | [$id, ((.metadata.container.tags // []) | join(","))] | @tsv
+  | [.id, ((.metadata.container.tags // []) | join(","))] | @tsv
 ' /tmp/ghcr-versions.json > /tmp/ghcr-swow-rc.tsv
 
 ghcr_count="$(wc -l < /tmp/ghcr-swow-rc.tsv | tr -d ' ')"
