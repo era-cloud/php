@@ -1,7 +1,8 @@
 name: Cleanup Paused swow-rc Tags
 
-# swow-rc 轨同源暂停后，按需清理 GHCR + Aliyun ACR 上的 swow-rc 镜像与历史 tag。
+# swow-rc 轨同源暂停后，按需清理 GHCR 上的 swow-rc 镜像与历史 tag。
 # 默认 dry_run=true，只列出候选；手动 dispatch 时把 dry_run 设为 false 才真正删除。
+# 注意：Aliyun ACR 上的 swow-rc 历史 tag 不在此自动清理（当前 ACR token 无 delete 权限）。
 
 on:
   workflow_dispatch:
@@ -11,11 +12,6 @@ on:
         type: boolean
         required: false
         default: true
-      debug_auth:
-        description: '只打印 ACR token claims 后退出（调试用）'
-        type: boolean
-        required: false
-        default: false
 
 permissions:
   contents: read
@@ -31,15 +27,10 @@ jobs:
     env:
       OWNER: era-cloud
       PACKAGE: php
-      ACR_REPO: eracloud/php
-      ACR_REGISTRY: ${{ vars.ACR_REGISTRY }}
-      ACR_USERNAME: ${{ vars.ACR_USERNAME }}
-      ACR_TOKEN: ${{ secrets.ACR_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - name: Cleanup swow-rc tags
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
-          DEBUG_AUTH: ${{ inputs.debug_auth }}
         run: ./.github/scripts/cleanup-swow-rc.sh
