@@ -83,6 +83,10 @@ if [[ "$www_auth" =~ ^[Bb]earer ]]; then
 		exit 1
 	fi
 	acr_auth_header="Bearer $acr_token"
+	if [ "${DEBUG_AUTH:-}" = "true" ]; then
+		python3 -c 'import sys,base64; p=sys.argv[1].split(".")[1]; p+="="*(-len(p)%4); print(base64.urlsafe_b64decode(p).decode())' "$acr_token"
+		exit 0
+	fi
 else
 	echo "ACR auth: Basic"
 fi

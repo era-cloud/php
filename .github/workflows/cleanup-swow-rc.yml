@@ -11,6 +11,11 @@ on:
         type: boolean
         required: false
         default: true
+      debug_auth:
+        description: '只打印 ACR token claims 后退出（调试用）'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -36,4 +41,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
+          DEBUG_AUTH: ${{ inputs.debug_auth }}
         run: ./.github/scripts/cleanup-swow-rc.sh
