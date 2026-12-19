@@ -64,13 +64,35 @@ if [ -z "${ACR_REGISTRY:-}" ] || [ -z "${ACR_USERNAME:-}" ] || [ -z "${ACR_TOKEN
 fi
 auth="$(printf '%s:%s' "$ACR_USERNAME" "$ACR_TOKEN" | base64 | tr -d '\n')"
 acr_base="https://$ACR_REGISTRY/v2/$repo"
+acr_auth_header="Basic $auth"
+# ACR 通常返回 Bearer challenge（realm/service），用账号密码换取 token 后再调用 registry API
+probe_hdr="$(mktemp)"
+curl -sS -D "$probe_hdr" -o /dev/null "https://$ACR_REGISTRY/v2/" || true
+www_auth="$(tr -d '\r' < "$probe_hdr" | awk 'tolower($1)=="www-authenticate:" { $1=""; sub(/^ /, ""); print }' | tail -1)"
+rm -f "$probe_hdr"
+if [[ "$www_auth" =~ ^[Bb]earer ]]; then
+	realm="$(sed -n 's/.*realm="\([^"]*\)".*/\1/p' <<<"$www_auth")"
+	service="$(sed -n 's/.*service="\([^"]*\)".*/\1/p' <<<"$www_auth")"
+	echo "ACR auth: Bearer token exchange (realm=$realm service=$service)"
+	token_args=(--data-urlencode "scope=repository:$repo:pull,push")
+	[ -n "$service" ] && token_args+=(--data-urlencode "service=$service")
+	token_json="$(curl -fsS -u "$ACR_USERNAME:$ACR_TOKEN" -G "$realm" "${token_args[@]}")"
+	acr_token="$(jq -r '.token // .access_token // empty' <<<"$token_json")"
+	if [ -z "$acr_token" ]; then
+		echo "::error::ACR token exchange returned no token"
+		exit 1
+	fi
+	acr_auth_header="Bearer $acr_token"
+else
+	echo "ACR auth: Basic"
+fi
 acr_tags="/tmp/acr-tags.txt"
 : > "$acr_tags"
 url="$acr_base/tags/list?n=1000"
 while [ -n "$url" ]; do
 	hdr="$(mktemp)"
 	body="$(mktemp)"
-	curl -fsS -D "$hdr" -H "Authorization: Basic $auth" "$url" -o "$body"
+	curl -fsS -D "$hdr" -H "Authorization: $acr_auth_header" "$url" -o "$body"
 	jq -r '.tags[]?' "$body" >> "$acr_tags"
 	next="$(tr -d '\r' < "$hdr" | awk 'tolower($1)=="link:" { print $0 }' | sed -n 's/.*<\([^>]*\)>; rel="next".*/\1/p' | head -1)"
 	rm -f "$hdr" "$body"
@@ -96,7 +118,7 @@ while IFS= read -r tag; do
 	[ -n "$tag" ] || continue
 	hdr="$(mktemp)"
 	if ! curl -fsS -D "$hdr" -o /dev/null \
-		-H "Authorization: Basic $auth" \
+		-H "Authorization: $acr_auth_header" \
 		-H 'Accept: application/vnd.oci.image.index.v1+json, application/vnd.docker.distribution.manifest.list.v2+json, application/vnd.oci.image.manifest.v1+json, application/vnd.docker.distribution.manifest.v2+json' \
 		"$acr_base/manifests/$tag"; then
 		echo "::warning::ACR manifest resolve failed: $tag"
@@ -122,7 +144,7 @@ if [ "$dry_run" != "true" ]; then
 	while IFS= read -r digest; do
 		[ -n "$digest" ] || continue
 		code="$(curl -sS -o /tmp/acr-delete.out -w '%{http_code}' -X DELETE \
-			-H "Authorization: Basic $auth" "$acr_base/manifests/$digest")"
+			-H "Authorization: $acr_auth_header" "$acr_base/manifests/$digest")"
 		case "$code" in
 		200|202|204)
 			echo "ACR deleted $digest"
@@ -149,7 +171,7 @@ if [ "$dry_run" != "true" ]; then
 	while [ -n "$url" ]; do
 		hdr="$(mktemp)"
 		body="$(mktemp)"
-		curl -fsS -D "$hdr" -H "Authorization: Basic $auth" "$url" -o "$body"
+		curl -fsS -D "$hdr" -H "Authorization: $acr_auth_header" "$url" -o "$body"
 		jq -r '.tags[]?' "$body" >> "$acr_tags"
 		next="$(tr -d '\r' < "$hdr" | awk 'tolower($1)=="link:" { print $0 }' | sed -n 's/.*<\([^>]*\)>; rel="next".*/\1/p' | head -1)"
 		rm -f "$hdr" "$body"
