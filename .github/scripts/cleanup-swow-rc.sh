@@ -74,7 +74,7 @@ if [[ "$www_auth" =~ ^[Bb]earer ]]; then
 	realm="$(sed -n 's/.*realm="\([^"]*\)".*/\1/p' <<<"$www_auth")"
 	service="$(sed -n 's/.*service="\([^"]*\)".*/\1/p' <<<"$www_auth")"
 	echo "ACR auth: Bearer token exchange (realm=$realm service=$service)"
-	token_args=(--data-urlencode "scope=repository:$repo:pull,push")
+	token_args=(--data-urlencode "scope=repository:$repo:pull,push,delete")
 	[ -n "$service" ] && token_args+=(--data-urlencode "service=$service")
 	token_json="$(curl -fsS -u "$ACR_USERNAME:$ACR_TOKEN" -G "$realm" "${token_args[@]}")"
 	acr_token="$(jq -r '.token // .access_token // empty' <<<"$token_json")"
