@@ -22,7 +22,13 @@ for version in "${versions[@]}"; do
 	rcVersion="${version%-rc}"
 	export version rcVersion
 	export has_swoole_rc="$(jq -r 'if .["swoole/swoole"].rc != null then "1" else "0" end' extensions.json)"
-	export has_swow_rc="$(jq -r 'if .["swow/swow-extension"].rc != null then "1" else "0" end' extensions.json)"
+	# swow-rc 仅在 rc.ref 与 stable.ref 不同（真正不同的 pre-release HEAD）时生成；
+	# 同源时暂停，避免与 stable 产出重复镜像/滞后的 alpha 版本号。
+	export has_swow_rc="$(jq -r '
+		if .["swow/swow-extension"].rc != null
+			and (.["swow/swow-extension"].rc.ref // "") != (.["swow/swow-extension"].stable.ref // "")
+		then "1" else "0" end
+	' extensions.json)"
 
 	# scrape the relevant API based on whether we're looking for pre-releases
 	if [ "$rcVersion" = "$version" ]; then
@@ -115,7 +121,7 @@ for version in "${versions[@]}"; do
 					) as $suite
 					| (
 						"cli",
-						# 8.6+：swow 已适配（v2.2.0），开放 swow / swow-rc；
+						# 8.6+：swow 已适配（v2.2.0），开放 swow（swow-rc 仅在 rc/stable 不同源时生成）；
 						# swoole / thread 尚无支持 8.6 的版本（swoole 源码里 #error require PHP <= 8.5）。
 						# 扩展 RC 轨按 extensions.json 里是否存在 rc 决定是否生成。
 						(if env.rcVersion | IN("8.2", "8.3", "8.4", "8.5") then

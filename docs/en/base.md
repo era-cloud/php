@@ -47,7 +47,7 @@ Available labels: `cn.era-cloud.layer`, `cn.era-cloud.ext.<name>` (`msgpack` / `
 | 8.3 | ✅ | ✅ | Same as above |
 | 8.2 | ✅ | ✅ | Same as above |
 
-8.6 provides `cli` / `zts` and the extension variants `swow` / `swow-rc` (upstream swow v2.2.0 supports PHP 8.6); `swoole` / `thread` do not yet support 8.6.
+8.6 provides `cli` / `zts` and the extension variant `swow` (upstream swow v2.2.0 supports PHP 8.6); `swoole` / `thread` do not yet support 8.6. The `swow-rc` track is paused while `rc.ref` and `stable.ref` point to the same commit and returns when upstream develop HEAD moves ahead.
 
 ## Tag list
 

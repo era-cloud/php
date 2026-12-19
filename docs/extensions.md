@@ -12,12 +12,14 @@ FROM ghcr.io/era-cloud/php:<php>-<cli|zts>-<suite>
 | `thread` | `zts` | 同 swoole，额外开 `--enable-swoole-thread`（ZTS） |
 | `swow` | `cli` | swow 稳定版 |
 | `swoole-rc` | `cli` | swoole 预发布轨 |
-| `swow-rc` | `cli` | swow 预发布轨 |
+| `swow-rc` | `cli` | swow 预发布轨（仅在与 stable 不同源时生成，当前暂停） |
 
 ::: info 预发布轨的版本口径
 `swoole-rc` 取 swoole 仓库最新 pre-release；`swow-rc` 的**版本号**取核心仓 `swow/swow` 的
 pre-release tag，实际安装的是 `swow-extension` 的 develop 分支 HEAD（alpha 每天可能变，
-因此仓库对 alpha 级变更只自动开 issue 提醒，不自动采用）。
+因此仓库对 alpha 级变更只自动开 issue 提醒，不自动采用）。当 `swow-rc` 的 ref 与 stable
+相同时（当前两者都是 v2.2.0 commit `0f736c3e`），暂停生成 `swow-rc` 变体，待上游 develop
+HEAD 前进后自动恢复。
 :::
 
 ## tag 语法
@@ -69,11 +71,11 @@ docker inspect --format '{{json .Config.Labels}}' ghcr.io/era-cloud/php:8.5-swoo
 
 | PHP | swoole | swoole-rc | swow | swow-rc | thread |
 | --- | --- | --- | --- | --- | --- |
-| 8.6 | — | — | ✅ | ✅ | — |
-| 8.5 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 8.4 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 8.3 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 8.2 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 8.6 | — | — | ✅ | — | — |
+| 8.5 | ✅ | ✅ | ✅ | — | ✅ |
+| 8.4 | ✅ | ✅ | ✅ | — | ✅ |
+| 8.3 | ✅ | ✅ | ✅ | — | ✅ |
+| 8.2 | ✅ | ✅ | ✅ | — | ✅ |
 
 ## tag 列表
 

@@ -123,7 +123,7 @@ notify="$(echo $notify)"
 	echo
 	echo "## 待处理 / 后续动作"
 	echo
-	echo "- 当前 8.6 已开放：\`$enabled86\`（base 为 cli/zts；扩展为 swow/swow-rc）。"
+	echo "- 当前 8.6 已开放：\`$enabled86\`（base 为 cli/zts；扩展为 swow；swow-rc 仅在与 stable 不同源时生成）。"
 	echo "- 待续：swoole/swoole 仍未适配 PHP 8.6（#6576 已关闭：维护者表示有计划但目前优先级不高）；就绪后可同时放开 8.6 的 \`swoole\` 与 \`thread\`（thread 依赖 zts base）。"
 	echo "- swow stable 已升到 v2.2.0（PHP 8.6 所需）；后续跨大版本升级仍由 extensions.sh 保护、需人工确认。"
 	echo "- 上游跟踪：swoole/swoole#6576（Support PHP 8.6）；swow/swow#295（Fix PHP 8.6 compatibility）、swow v2.2.0 发布说明（支持 PHP 8.6 \`Io\\Poll\`）。"

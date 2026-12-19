@@ -13,11 +13,11 @@
 
 | 项 | 值 |
 |---|---|
-| 变体 | 128（8.2–8.5 各 28：cli/zts/swoole/swoole-rc/swow/swow-rc/thread × 4 suite；8.6 的 16：cli/zts/swow/swow-rc） |
+| 变体 | 108（8.2–8.5 各 24：cli/zts/swoole/swoole-rc/swow/thread × 4 suite；8.6 的 12：cli/zts/swow；swow-rc 同源暂停） |
 | 结构 | 单层：每个变体各自编译 PHP |
 | registry tag | 4279（含历史） |
 | 扩展版本 | `extensions.json`（commit-sha pin）+ `cn.era-cloud.ext.*` label |
-| 扩展 RC 轨 | `swoole-rc` / `swow-rc`（`thread-rc` 已移除：swoole RC 不支持线程模式） |
+| 扩展 RC 轨 | `swoole-rc` / `swow-rc`（`thread-rc` 已移除：swoole RC 不支持线程模式；`swow-rc` 同源时暂停） |
 
 ## 3. 分层设计
 

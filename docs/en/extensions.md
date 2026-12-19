@@ -12,12 +12,14 @@ FROM ghcr.io/era-cloud/php:<php>-<cli|zts>-<suite>
 | `thread` | `zts` | Same swoole, with `--enable-swoole-thread` (ZTS) |
 | `swow` | `cli` | swow stable |
 | `swoole-rc` | `cli` | swoole pre-release track |
-| `swow-rc` | `cli` | swow pre-release track |
+| `swow-rc` | `cli` | swow pre-release track (generated only when different from stable; paused now) |
 
 ::: info Pre-release version policy
 `swoole-rc` uses the latest pre-release from the swoole repository. For `swow-rc`, the **version number** comes from a
 pre-release tag in the core `swow/swow` repo, while the actual installed code is `swow-extension` develop HEAD (alpha can
-change daily, so the repo only opens an issue for alpha-level changes and does not adopt them automatically).
+change daily, so the repo only opens an issue for alpha-level changes and does not adopt them automatically). When the
+`swow-rc` ref equals stable (currently both are the v2.2.0 commit `0f736c3e`), the `swow-rc` variants are paused and
+return automatically once upstream develop HEAD moves ahead.
 :::
 
 ## Tag syntax
@@ -69,11 +71,11 @@ Each extension variant only writes the label for the extension it actually insta
 
 | PHP | swoole | swoole-rc | swow | swow-rc | thread |
 | --- | --- | --- | --- | --- | --- |
-| 8.6 | — | — | ✅ | ✅ | — |
-| 8.5 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 8.4 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 8.3 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 8.2 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 8.6 | — | — | ✅ | — | — |
+| 8.5 | ✅ | ✅ | ✅ | — | ✅ |
+| 8.4 | ✅ | ✅ | ✅ | — | ✅ |
+| 8.3 | ✅ | ✅ | ✅ | — | ✅ |
+| 8.2 | ✅ | ✅ | ✅ | — | ✅ |
 
 ## Tag list
 

@@ -54,15 +54,15 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 | **8.2** (8.2.37) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ### 预发布轨
-| PHP | swoole-rc | swow-rc |
-|-----|-----|-----|
-| **8.6** (8.6.1) | — | ✅ |
-| **8.5** (8.5.14) | ✅ | ✅ |
-| **8.4** (8.4.29) | ✅ | ✅ |
-| **8.3** (8.3.38) | ✅ | ✅ |
-| **8.2** (8.2.37) | ✅ | ✅ |
+| PHP | swoole-rc |
+|-----|-----|
+| **8.6** (8.6.1) | — |
+| **8.5** (8.5.14) | ✅ |
+| **8.4** (8.4.29) | ✅ |
+| **8.3** (8.3.38) | ✅ |
+| **8.2** (8.2.37) | ✅ |
 
-每个版本支持发行版：`trixie` / `bookworm` / `alpine3.25` / `alpine3.24`（共 128 个变体）。
+每个版本支持发行版：`trixie` / `bookworm` / `alpine3.25` / `alpine3.24`（共 108 个变体）。
 <!-- VERSION-MATRIX-END -->
 
 ## 扩展版本
@@ -83,7 +83,7 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 - `swoole` — 内置 [Swoole](https://github.com/swoole/swoole-src) 扩展
 - `swow` — 内置 [Swow](https://github.com/swow/swow) 扩展
 - `thread` — **ZTS PHP + Swoole 线程模式**（`--enable-swoole-thread`，单进程多线程）
-- **注意**：`8.6` 提供 `cli` / `zts`，并已开放扩展层 `swow` / `swow-rc`（上游 swow v2.2.0 起支持 PHP 8.6）；`swoole` / `thread` 尚无可编译于 PHP 8.6 的上游版本，等适配后再加入（见 `.github/workflows/check-86-extensions.yml` 的每周检查）
+- **注意**：`8.6` 提供 `cli` / `zts`，并已开放扩展层 `swow`（上游 swow v2.2.0 起支持 PHP 8.6）；`swow-rc` 在 `rc.ref` 与 `stable.ref` 同源时暂停生成，`swoole` / `thread` 尚无可编译于 PHP 8.6 的上游版本，等适配后再加入（见 `.github/workflows/check-86-extensions.yml` 的每周检查）
 
 ## 镜像 Tag 矩阵
 

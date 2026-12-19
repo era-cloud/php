@@ -83,7 +83,7 @@ jobs:
           后续动作：
 
           - 在 \`versions.sh\` 中为 8.6 放开已就绪扩展对应的变体（当前 8.6 已开放变体见 versions.json）：
-            - swow 就绪 → 放开 \`swow\` / \`swow-rc\`（注意 extensions.json stable 需 v2.2.0+）
+            - swow 就绪 → 放开 \`swow\`（\`swow-rc\` 仅在与 stable 不同源时生成；注意 extensions.json stable 需 v2.2.0+）
             - swoole 就绪 → 放开 \`swoole\` 与 \`thread\`（thread 依赖 zts base）
           - 运行 \`./update.sh\` 重新生成 Dockerfile，本地构建验证后推送。
 

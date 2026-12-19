@@ -36,7 +36,7 @@
   - `thread` 复用 swoole 的版本号（`thread` / `thread-6.2.6`）。
 - 一个变体的**第一个 tag** 必须保持 `<phpFull>-<variant>-<suite>`：它是 `matrix.name`，
   也是 `.build-state.json` / `.image-metrics.json` 的键，改动会打乱增量构建。
-- tag 数与 registry 规模：当前规则 **905** 个（原 448）；registry 总量见文档站。
+- tag 数与 registry 规模：当前规则 **782** 个（原 448；`swow-rc` 同源暂停前为 905）；registry 总量见文档站。
 
 ## 文档站（docs/，GitHub Pages）
 
@@ -68,10 +68,11 @@
 | PHP | 变体 |
 |---|---|
 | 8.2 / 8.3 / 8.4 / 8.5 | `cli` `swoole` `zts` `swow` `thread` |
-| 8.6（当前） | `cli` `zts` `swow` `swow-rc` |
+| 8.6（当前） | `cli` `zts` `swow` |
 
-- 8.6 还没有 `swoole` / `thread`：swoole master 的 `composer.json` 仍写 `php >=8.2 <8.6`，源码里 `#error "require PHP version 8.5 or earlier"`。swow v2.2.0（2026-12）已支持 PHP 8.6，8.6 已开放 `swow` / `swow-rc`。
-- 变体列表在 `versions.sh` 的 jq 里控制（`IN("8.2", "8.3", "8.4", "8.5")` 条件；else 分支为 8.6 的 `zts` / `swow` / `swow-rc`）。`.github/workflows/check-86-extensions.yml` 每周从上游主干源码实编译 swoole / swow，结果写入跟踪 issue #8；仅当发现「已就绪但 8.6 尚未启用」的扩展时才推飞书 + 开 reminder issue。
+- 8.6 还没有 `swoole` / `thread`：swoole master 的 `composer.json` 仍写 `php >=8.2 <8.6`，源码里 `#error "require PHP version 8.5 or earlier"`。swow v2.2.0（2026-12）已支持 PHP 8.6，8.6 已开放 `swow`。
+- `swow-rc` 仅在 `extensions.json` 里 `rc.ref != stable.ref` 时生成；当前两者同为 v2.2.0 commit `0f736c3e`，暂停 20 个 `swow-rc` 变体，等上游 develop HEAD 前进后自动恢复。
+- 变体列表在 `versions.sh` 的 jq 里控制（`IN("8.2", "8.3", "8.4", "8.5")` 条件；else 分支为 8.6 的 `zts` / `swow`）。`.github/workflows/check-86-extensions.yml` 每周从上游主干源码实编译 swoole / swow，结果写入跟踪 issue #8；仅当发现「已就绪但 8.6 尚未启用」的扩展时才推飞书 + 开 reminder issue。
 
 ### 扩展安装（PIE）
 
@@ -144,14 +145,15 @@
   - 无纯正式版的包（如 igbinary）回退到最新版本
   - 连续失败（限流/网络）时保留原值，不会把 pin 清空
 - 模板用 `env.ext_*` 渲染 `pie install 'pkg:dev-branch#sha'`；`update.sh` 已把 `./extensions.sh` 加在 `versions.sh` 之后。
+- `versions.sh` 的 `has_swow_rc` 要求 `swow` 的 `rc.ref != stable.ref`，同源时不生成 `swow-rc` 变体（避免与 stable 重复镜像和滞后的 alpha 版本号）。
 - **PIE 不能按 tag 安装**（`pkg:6.2.6` / `pkg:v6.2.6` 都会报找不到），所以统一用 commit-sha pin。
 - 每个扩展变体只写入自身安装的扩展 `cn.era-cloud.ext.<name>` label（可读版本号）；base 镜像写核心第三方扩展 label。`docker inspect` 可追溯。
 - README 的「扩展版本」区块由 `update-readme.sh` 从 extensions.json 生成（`<!-- EXT-VERSIONS-START/END -->`）。
 
 ### 扩展 RC 轨
 
-- 变体名：`swoole-rc` / `swow-rc`，只在 `extensions.json` 里对应包存在 `rc` 且该 PHP 版本可用时生成（8.2–8.5 有 `swoole-rc`/`swow-rc`；8.6 仅有 `swow-rc`）。`thread-rc` 已移除（swoole RC 不支持线程模式）。
+- 变体名：`swoole-rc` / `swow-rc`，只在 `extensions.json` 里对应包存在 `rc` 且该 PHP 版本可用时生成（8.2–8.5 有 `swoole-rc`；8.6 无 `swoole-rc`）。`thread-rc` 已移除（swoole RC 不支持线程模式）。`swow-rc` 额外要求 `rc.ref != stable.ref`：同源时暂停（当前 rc/stable 都为 v2.2.0 commit `0f736c3e`），上游 develop HEAD 前进后自动恢复。
 - `swow` 的 pre-release 发布在核心仓库 `swow/swow`（v2.0.0-alpha.3），`swow-extension` 只有 v0.2.0-alpha.1：
   `extensions.sh` 对 swow 特殊处理 —— 版本号取核心仓 tag，ref 指 `swow-extension` 的 develop HEAD。
-- 变体矩阵：8.2–8.5 各 28 个（cli/zts + swoole/swow/thread + swoole-rc/swow-rc × 4 suite，共 112），8.6 为 16 个（cli/zts/swow/swow-rc × 4 suite），合计 128。
+- 变体矩阵：8.2–8.5 各 24 个（cli/zts + swoole/swow/thread + swoole-rc × 4 suite，共 96），8.6 为 12 个（cli/zts/swow × 4 suite），合计 108（swow-rc 同源暂停中）。
 - README 版本矩阵的列顺序：cli / zts / swoole / swoole-rc / swow / swow-rc / thread / thread-rc。
