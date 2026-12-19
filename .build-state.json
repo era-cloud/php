@@ -132,7 +132,7 @@
   "8.3.38-cli-alpine3.23": "69c03b2a80a5d526f4bbfe25a802f55ba4ce4b84",
   "8.5.14-swow-rc-trixie": "14703eeccb6ead228496979a1fd90db3ea6d874a",
   "8.5.14-swoole-rc-alpine3.23": "9bb6f8780d72e955fa835b1fe7cd946df5c89ee6",
-  "8.4.29-swoole-trixie": "c2aabe18251c4598481b9a240d3dcc03efb7ff30",
+  "8.4.29-swoole-trixie": "1c3ba27796afa78a54c0d3ef3e2d1bb9163d12b7",
   "8.3.38-thread-trixie": "14703eeccb6ead228496979a1fd90db3ea6d874a",
   "8.2.37-swoole-rc-bookworm": "14703eeccb6ead228496979a1fd90db3ea6d874a",
   "8.4.29-zts-bookworm": "c2aabe18251c4598481b9a240d3dcc03efb7ff30",

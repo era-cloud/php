@@ -690,11 +690,11 @@
     "version": "8.4",
     "variant": "swoole",
     "distro": "trixie",
-    "built_at": "2026-12-19T08:47:40Z",
-    "size": 185946728,
+    "built_at": "2026-12-19T11:38:37Z",
+    "size": 185707511,
     "critical": 1,
     "high": 72,
-    "pull_size": 185678152,
+    "pull_size": 185685505,
     "size_uncompressed": 573266432
   },
   {

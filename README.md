@@ -146,7 +146,7 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 | 8.5-swoole-bookworm | 8.5 | bookworm | 2026-12-19T10:14:31Z | 167.6 MB | 167.3 MB | 4/101 |
 | 8.4-swoole-alpine3.25 | 8.4 | alpine3.25 | 2026-12-19T10:15:22Z | 44.7 MB | 44.7 MB | 0/3 |
 | 8.4-swoole-alpine3.24 | 8.4 | alpine3.24 | 2026-12-19T10:16:42Z | 47.3 MB | 47.1 MB | 0/9 |
-| 8.4-swoole-trixie | 8.4 | trixie | 2026-12-19T08:47:40Z | 177.3 MB | 177.1 MB | 1/72 |
+| 8.4-swoole-trixie | 8.4 | trixie | 2026-12-19T11:38:37Z | 177.1 MB | 177.1 MB | 1/72 |
 | 8.4-swoole-bookworm | 8.4 | bookworm | 2026-12-19T10:16:41Z | 165.7 MB | 165.4 MB | 4/101 |
 | 8.3-swoole-alpine3.25 | 8.3 | alpine3.25 | 2026-12-19T10:17:24Z | 42.3 MB | 42.3 MB | 0/3 |
 | 8.3-swoole-alpine3.24 | 8.3 | alpine3.24 | 2026-12-19T10:20:25Z | 44.7 MB | 44.7 MB | 0/9 |
