@@ -25,12 +25,18 @@
 FROM {{ env.from }}
 
 # 分层信息：便于 docker inspect 追溯这一层是基于哪个 base 构建的
+# 只写本变体实际安装的扩展版本，避免其他扩展版本变化导致无关变体重建
 LABEL cn.era-cloud.layer="extension" \
       cn.era-cloud.base="{{ env.from }}" \
-      cn.era-cloud.ext.swoole="{{ env.ext_swoole_ver }}" \
-      cn.era-cloud.ext.swow="{{ env.ext_swow_ver }}" \
-      cn.era-cloud.ext.swoole-rc="{{ env.ext_swoole_rc_ver }}" \
+{{ if env.variant == "swoole" or env.variant == "thread" then ( -}}
+      cn.era-cloud.ext.swoole="{{ env.ext_swoole_ver }}"
+{{ ) elif env.variant == "swoole-rc" then ( -}}
+      cn.era-cloud.ext.swoole-rc="{{ env.ext_swoole_rc_ver }}"
+{{ ) elif env.variant == "swow" then ( -}}
+      cn.era-cloud.ext.swow="{{ env.ext_swow_ver }}"
+{{ ) elif env.variant == "swow-rc" then ( -}}
       cn.era-cloud.ext.swow-rc="{{ env.ext_swow_rc_ver }}"
+{{ ) else "" end -}}
 
 {{ if is_swoole then ( -}}
 # swoole module（PHP 与 EXTRA_EXT 已由 base 层提供，这里只准备 swoole 的编译依赖）

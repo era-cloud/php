@@ -13,11 +13,9 @@
 FROM ghcr.io/era-cloud/php:8.2-cli-alpine3.24
 
 # 分层信息：便于 docker inspect 追溯这一层是基于哪个 base 构建的
+# 只写本变体实际安装的扩展版本，避免其他扩展版本变化导致无关变体重建
 LABEL cn.era-cloud.layer="extension" \
       cn.era-cloud.base="ghcr.io/era-cloud/php:8.2-cli-alpine3.24" \
-      cn.era-cloud.ext.swoole="v6.3.2" \
-      cn.era-cloud.ext.swow="v2.2.0" \
-      cn.era-cloud.ext.swoole-rc="v6.3.0-rc2" \
       cn.era-cloud.ext.swow-rc="v2.0.0-alpha.3"
 
 # swow
