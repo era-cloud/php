@@ -99,6 +99,26 @@
       }
     ]
   },
+  "8.2-cli-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-cli-bookworm": {
     "critical": [
       {
@@ -123,11 +143,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -172,11 +187,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -514,34 +524,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -557,11 +542,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -604,11 +584,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -639,16 +614,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -657,11 +622,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -677,16 +637,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -995,11 +945,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -1028,11 +973,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -1181,6 +1121,26 @@
       }
     ]
   },
+  "8.2-swoole-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-swoole-bookworm": {
     "critical": [
       {
@@ -1205,11 +1165,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -1254,11 +1209,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -1596,34 +1546,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -1639,11 +1564,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -1686,11 +1606,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -1721,16 +1636,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -1739,11 +1644,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -1759,16 +1659,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -1882,6 +1772,26 @@
       }
     ]
   },
+  "8.2-swoole-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-swoole-rc-bookworm": {
     "critical": [
       {
@@ -1906,11 +1816,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -1955,11 +1860,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -2297,34 +2197,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -2340,11 +2215,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -2387,11 +2257,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -2422,16 +2287,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -2440,11 +2295,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -2460,16 +2310,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -2778,11 +2618,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -2811,11 +2646,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -3159,11 +2989,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -3192,11 +3017,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -3345,6 +3165,26 @@
       }
     ]
   },
+  "8.2-swow-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-swow-bookworm": {
     "critical": [
       {
@@ -3369,11 +3209,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -3418,11 +3253,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -3760,34 +3590,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -3803,11 +3608,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -3850,11 +3650,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -3885,16 +3680,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -3903,11 +3688,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -3923,16 +3703,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -4046,6 +3816,26 @@
       }
     ]
   },
+  "8.2-swow-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-swow-rc-bookworm": {
     "critical": [
       {
@@ -4070,11 +3860,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -4119,11 +3904,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -4461,34 +4241,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -4504,11 +4259,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -4551,11 +4301,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -4586,16 +4331,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -4604,11 +4339,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -4624,16 +4354,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -4942,11 +4662,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -4975,11 +4690,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -5323,11 +5033,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -5356,11 +5061,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -5509,6 +5209,26 @@
       }
     ]
   },
+  "8.2-thread-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-thread-bookworm": {
     "critical": [
       {
@@ -5533,11 +5253,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -5582,11 +5297,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -5924,34 +5634,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -5967,11 +5652,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -6014,11 +5694,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -6049,16 +5724,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -6067,11 +5732,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -6087,16 +5747,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -6405,11 +6055,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -6438,11 +6083,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -6591,6 +6231,26 @@
       }
     ]
   },
+  "8.2-zts-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.2-zts-bookworm": {
     "critical": [
       {
@@ -6615,11 +6275,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -6664,11 +6319,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -7006,34 +6656,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -7049,11 +6674,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -7096,11 +6716,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -7131,16 +6746,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -7149,11 +6754,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -7169,16 +6769,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -7487,11 +7077,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -7520,11 +7105,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -7673,6 +7253,26 @@
       }
     ]
   },
+  "8.3-cli-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-cli-bookworm": {
     "critical": [
       {
@@ -7697,11 +7297,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -7746,11 +7341,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -8088,34 +7678,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -8131,11 +7696,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -8178,11 +7738,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -8213,16 +7768,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -8231,11 +7776,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -8251,16 +7791,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -8569,11 +8099,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -8602,11 +8127,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -8755,6 +8275,26 @@
       }
     ]
   },
+  "8.3-swoole-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-swoole-bookworm": {
     "critical": [
       {
@@ -8779,11 +8319,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -8828,11 +8363,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -9170,34 +8700,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -9213,11 +8718,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -9260,11 +8760,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -9295,16 +8790,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -9313,11 +8798,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -9333,16 +8813,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -9456,6 +8926,26 @@
       }
     ]
   },
+  "8.3-swoole-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-swoole-rc-bookworm": {
     "critical": [
       {
@@ -9480,11 +8970,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -9529,11 +9014,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -9871,34 +9351,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -9914,11 +9369,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -9961,11 +9411,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -9996,16 +9441,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -10014,11 +9449,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -10034,16 +9464,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -10352,11 +9772,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -10385,11 +9800,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -10733,11 +10143,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -10766,11 +10171,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -10919,6 +10319,26 @@
       }
     ]
   },
+  "8.3-swow-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-swow-bookworm": {
     "critical": [
       {
@@ -10943,11 +10363,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -10992,11 +10407,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -11334,34 +10744,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -11377,11 +10762,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -11424,11 +10804,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -11459,16 +10834,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -11477,11 +10842,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -11497,16 +10857,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -11620,6 +10970,26 @@
       }
     ]
   },
+  "8.3-swow-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-swow-rc-bookworm": {
     "critical": [
       {
@@ -11644,11 +11014,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -11693,11 +11058,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -12035,34 +11395,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -12078,11 +11413,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -12125,11 +11455,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -12160,16 +11485,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -12178,11 +11493,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -12198,16 +11508,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -12516,11 +11816,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -12549,11 +11844,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -12897,11 +12187,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -12930,11 +12215,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -13083,6 +12363,26 @@
       }
     ]
   },
+  "8.3-thread-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-thread-bookworm": {
     "critical": [
       {
@@ -13107,11 +12407,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -13156,11 +12451,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -13498,34 +12788,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -13541,11 +12806,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -13588,11 +12848,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -13623,16 +12878,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -13641,11 +12886,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -13661,16 +12901,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -13979,11 +13209,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -14012,11 +13237,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -14165,6 +13385,26 @@
       }
     ]
   },
+  "8.3-zts-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.3-zts-bookworm": {
     "critical": [
       {
@@ -14189,11 +13429,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -14238,11 +13473,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -14580,34 +13810,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -14623,11 +13828,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -14670,11 +13870,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -14705,16 +13900,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -14723,11 +13908,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -14743,16 +13923,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -15061,11 +14231,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -15094,11 +14259,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -15247,6 +14407,26 @@
       }
     ]
   },
+  "8.4-cli-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-cli-bookworm": {
     "critical": [
       {
@@ -15271,11 +14451,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -15320,11 +14495,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -15662,34 +14832,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -15705,11 +14850,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -15752,11 +14892,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -15787,16 +14922,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -15805,11 +14930,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -15825,16 +14945,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -16143,11 +15253,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -16176,11 +15281,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -16329,6 +15429,26 @@
       }
     ]
   },
+  "8.4-swoole-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-swoole-bookworm": {
     "critical": [
       {
@@ -16353,11 +15473,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -16402,11 +15517,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -16744,34 +15854,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -16787,11 +15872,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -16834,11 +15914,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -16869,16 +15944,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -16887,11 +15952,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -16907,16 +15967,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -17030,6 +16080,26 @@
       }
     ]
   },
+  "8.4-swoole-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-swoole-rc-bookworm": {
     "critical": [
       {
@@ -17054,11 +16124,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -17103,11 +16168,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -17445,34 +16505,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -17488,11 +16523,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -17535,11 +16565,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -17570,16 +16595,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -17588,11 +16603,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -17608,16 +16618,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -17926,11 +16926,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -17959,11 +16954,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -18307,11 +17297,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -18340,11 +17325,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -18493,6 +17473,26 @@
       }
     ]
   },
+  "8.4-swow-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-swow-bookworm": {
     "critical": [
       {
@@ -18517,11 +17517,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -18566,11 +17561,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -18908,34 +17898,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -18951,11 +17916,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -18998,11 +17958,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -19033,16 +17988,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -19051,11 +17996,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -19071,16 +18011,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -19194,6 +18124,26 @@
       }
     ]
   },
+  "8.4-swow-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-swow-rc-bookworm": {
     "critical": [
       {
@@ -19218,11 +18168,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -19267,11 +18212,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -19609,34 +18549,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -19652,11 +18567,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -19699,11 +18609,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -19734,16 +18639,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -19752,11 +18647,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -19772,16 +18662,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -20090,11 +18970,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -20123,11 +18998,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -20471,11 +19341,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -20504,11 +19369,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -20657,6 +19517,26 @@
       }
     ]
   },
+  "8.4-thread-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-thread-bookworm": {
     "critical": [
       {
@@ -20681,11 +19561,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -20730,11 +19605,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -21072,34 +19942,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -21115,11 +19960,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -21162,11 +20002,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -21197,16 +20032,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -21215,11 +20040,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -21235,16 +20055,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -21553,11 +20363,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -21586,11 +20391,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -21739,6 +20539,26 @@
       }
     ]
   },
+  "8.4-zts-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.4-zts-bookworm": {
     "critical": [
       {
@@ -21763,11 +20583,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -21812,11 +20627,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -22154,34 +20964,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -22197,11 +20982,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -22244,11 +21024,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -22279,16 +21054,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -22297,11 +21062,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -22317,16 +21077,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -22635,11 +21385,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -22668,11 +21413,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -22821,6 +21561,26 @@
       }
     ]
   },
+  "8.5-cli-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-cli-bookworm": {
     "critical": [
       {
@@ -22845,11 +21605,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -22894,11 +21649,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -23236,34 +21986,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -23279,11 +22004,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -23326,11 +22046,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -23361,16 +22076,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -23379,11 +22084,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -23399,16 +22099,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -23717,11 +22407,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -23750,11 +22435,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -23903,6 +22583,26 @@
       }
     ]
   },
+  "8.5-swoole-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-swoole-bookworm": {
     "critical": [
       {
@@ -23927,11 +22627,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -23976,11 +22671,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -24318,34 +23008,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -24361,11 +23026,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -24408,11 +23068,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -24443,16 +23098,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -24461,11 +23106,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -24481,16 +23121,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -24604,6 +23234,26 @@
       }
     ]
   },
+  "8.5-swoole-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-swoole-rc-bookworm": {
     "critical": [
       {
@@ -24628,11 +23278,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -24677,11 +23322,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -25019,34 +23659,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -25062,11 +23677,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -25109,11 +23719,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -25144,16 +23749,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -25162,11 +23757,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -25182,16 +23772,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -25500,11 +24080,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -25533,11 +24108,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -25881,11 +24451,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -25914,11 +24479,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -26067,6 +24627,26 @@
       }
     ]
   },
+  "8.5-swow-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-swow-bookworm": {
     "critical": [
       {
@@ -26091,11 +24671,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -26140,11 +24715,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -26482,34 +25052,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -26525,11 +25070,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -26572,11 +25112,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -26607,16 +25142,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -26625,11 +25150,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -26645,16 +25165,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -26768,6 +25278,26 @@
       }
     ]
   },
+  "8.5-swow-rc-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-swow-rc-bookworm": {
     "critical": [
       {
@@ -26792,11 +25322,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -26841,11 +25366,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -27183,34 +25703,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -27226,11 +25721,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -27273,11 +25763,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -27308,16 +25793,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -27326,11 +25801,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -27346,16 +25816,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -27664,11 +26124,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -27697,11 +26152,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -28045,11 +26495,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -28078,11 +26523,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -28231,6 +26671,26 @@
       }
     ]
   },
+  "8.5-thread-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-thread-bookworm": {
     "critical": [
       {
@@ -28255,11 +26715,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -28304,11 +26759,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -28646,34 +27096,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -28689,11 +27114,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -28736,11 +27156,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -28771,16 +27186,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -28789,11 +27194,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -28809,16 +27209,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -29127,11 +27517,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -29160,11 +27545,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -29313,6 +27693,26 @@
       }
     ]
   },
+  "8.5-zts-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.5-zts-bookworm": {
     "critical": [
       {
@@ -29337,11 +27737,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -29386,11 +27781,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -29728,34 +28118,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -29771,11 +28136,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -29818,11 +28178,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -29853,16 +28208,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -29871,11 +28216,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -29891,16 +28231,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -30209,11 +28539,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -30242,11 +28567,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -30395,6 +28715,26 @@
       }
     ]
   },
+  "8.6-cli-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.6-cli-bookworm": {
     "critical": [
       {
@@ -30419,11 +28759,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -30468,11 +28803,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -30810,34 +29140,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -30853,11 +29158,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -30900,11 +29200,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -30935,16 +29230,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -30953,11 +29238,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -30973,16 +29253,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -31291,11 +29561,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -31324,11 +29589,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
@@ -33997,6 +32257,26 @@
       }
     ]
   },
+  "8.6-zts-alpine3.25": {
+    "critical": [],
+    "high": [
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "busybox-binsh",
+        "version": "1.38.0-r9"
+      },
+      {
+        "id": "CVE-2026-124747",
+        "package": "ssl_client",
+        "version": "1.38.0-r9"
+      }
+    ]
+  },
   "8.6-zts-bookworm": {
     "critical": [
       {
@@ -34021,11 +32301,6 @@
       }
     ],
     "high": [
-      {
-        "id": "CVE-2026-53613",
-        "package": "bsdutils",
-        "version": "1:2.38.1-5+deb12u3"
-      },
       {
         "id": "CVE-2026-12064",
         "package": "curl",
@@ -34070,11 +32345,6 @@
         "id": "CVE-2026-54369",
         "package": "libacl1",
         "version": "2.3.1-3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libblkid1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-12064",
@@ -34412,34 +32682,9 @@
         "version": "2.5.13+dfsg-5"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libmount1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "libncursesw6",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-modules-bin",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam-runtime",
-        "version": "1.5.2-6+deb12u2"
-      },
-      {
-        "id": "CVE-2025-6020",
-        "package": "libpam0g",
-        "version": "1.5.2-6+deb12u2"
       },
       {
         "id": "CVE-2026-0799",
@@ -34455,11 +32700,6 @@
         "id": "CVE-2026-9538",
         "package": "libperl5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "libsmartcols1",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-11822",
@@ -34502,11 +32742,6 @@
         "version": "252.39-1~deb12u2"
       },
       {
-        "id": "CVE-2026-53613",
-        "package": "libuuid1",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2026-74860",
         "package": "libxml2",
         "version": "2.9.14+dfsg-1.3~deb12u6"
@@ -34537,16 +32772,6 @@
         "version": "2.9.14+dfsg-1.3~deb12u6"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login",
-        "version": "1:4.13+dfsg1-1+deb12u2"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "mount",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
         "id": "CVE-2025-69720",
         "package": "ncurses-base",
         "version": "6.4-4"
@@ -34555,11 +32780,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.4-4"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.13+dfsg1-1+deb12u2"
       },
       {
         "id": "CVE-2026-9538",
@@ -34575,16 +32795,6 @@
         "id": "CVE-2026-9538",
         "package": "perl-modules-5.36",
         "version": "5.36.0-7+deb12u4"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux",
-        "version": "2.38.1-5+deb12u3"
-      },
-      {
-        "id": "CVE-2026-53613",
-        "package": "util-linux-extra",
-        "version": "2.38.1-5+deb12u3"
       },
       {
         "id": "CVE-2026-58471",
@@ -34893,11 +33103,6 @@
         "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
       },
       {
-        "id": "CVE-2026-150246",
-        "package": "login.defs",
-        "version": "1:4.17.4-2"
-      },
-      {
         "id": "CVE-2026-76642",
         "package": "mount",
         "version": "2.41.5-0+deb13u1"
@@ -34926,11 +33131,6 @@
         "id": "CVE-2025-69720",
         "package": "ncurses-bin",
         "version": "6.5+20250216-2"
-      },
-      {
-        "id": "CVE-2026-150246",
-        "package": "passwd",
-        "version": "1:4.17.4-2"
       },
       {
         "id": "CVE-2026-9538",
