@@ -36,6 +36,6 @@ PHP 版本: 8.6.0      变体: cli       suite: trixie
 :::
 
 ::: tip 关于「基于」列
-- 基础镜像行显示官方父镜像：`debian:trixie-slim` / `alpine:3.24`
+- 基础镜像行显示官方父镜像：`debian:trixie-slim` / `alpine:3.25`
 - 扩展镜像行显示它 `FROM` 的自家 base tag：如 `8.5-cli-trixie`、`8.5-zts-trixie`
 :::

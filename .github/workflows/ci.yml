@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       variants:
-        description: '只构建匹配的变体（逗号分隔、子串匹配，可为空=全部）。例: 8.5-bookworm-swoole, swoole, alpine3.24'
+        description: '只构建匹配的变体（逗号分隔、子串匹配，可为空=全部）。例: 8.5-bookworm-swoole, swoole, alpine3.25'
         required: false
         default: ''
   # pull_request:

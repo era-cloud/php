@@ -1,7 +1,7 @@
 name: Check PHP 8.6 Extension Support
 
 # 每周检查 swoole / swow 是否已经能编译到 PHP 8.6。
-# 背景：8.6-rc 目前只出 cli / zts，因为这两个扩展没有任何可编译于 8.6 的版本
+# 背景：8.6 目前只出 cli / zts，因为这两个扩展还没有可编译于 8.6 的版本
 # （swoole master 的 composer.json 明写 php <8.6）。等这里变绿并开 issue 后，
 # 把 versions.sh 里的 IN("8.2", "8.3", "8.4", "8.5") 条件去掉即可恢复 5 个变体。
 
@@ -24,7 +24,7 @@ jobs:
     name: Probe swoole / swow against PHP 8.6
     runs-on: ubuntu-latest
     env:
-      IMAGE: ghcr.io/era-cloud/php:8.6-rc-cli-trixie
+      IMAGE: ghcr.io/era-cloud/php:8.6-cli-trixie
     steps:
       - name: Login to ghcr
         run: docker login --username '${{ github.actor }}' --password '${{ secrets.GITHUB_TOKEN }}' ghcr.io
@@ -88,7 +88,7 @@ jobs:
 
           - 从 \`versions.sh\` 的变体列表里去掉 \`IN("8.2", "8.3", "8.4", "8.5")\` 条件
             （即 8.6+ 也生成 \`swoole\` / \`swow\` / \`thread\`）
-          - 运行 \`./apply-templates.sh 8.6-rc\` 与 \`./update.sh 8.6-rc\` 重新生成
+          - 运行 ./update.sh 重新生成（或依次 ./versions.sh、./apply-templates.sh）
           - 本地构建验证后推送
 
           该 issue 由 \`.github/workflows/check-86-extensions.yml\` 自动创建。

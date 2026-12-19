@@ -92,7 +92,7 @@ swoole-rc / swoole-6.3-rc  RC 轨
 8.5-swoole-6.2-alpine3.24 / swoole-6.2-alpine3.24
 ```
 
-- 无 PHP 版本的 tag（`swoole`、`swoole-6.2`）指向「最新实际存在该扩展的 PHP 版本 + 最新 alpine suite」——当前为 php 8.5 + alpine3.24。
+- 无 PHP 版本的 tag（`swoole`、`swoole-6.2`）指向「最新实际存在该扩展的 PHP 版本 + 最新 alpine suite」——当前为 php 8.5 + alpine3.25。
 - 不在扩展版本 tag 上使用 `latest` / `8` 等全局别名，避免歧义。
 
 ### 4.2 规模（实施后实测，按当前 120 变体）

@@ -9,7 +9,7 @@ end='<!-- TAG-MATRIX-END -->'
 block="$(
 	jq -r '
 		def verid: (.version | sub("-rc$"; "") | split(".") | map(tonumber)) | .[0]*10000 + .[1]*100 + (.[2] // 0);
-		def distroid: if .distro=="alpine3.24" then 0 elif .distro=="alpine3.23" then 1 elif .distro=="trixie" then 2 else 3 end;
+		def distroid: if .distro=="alpine3.25" then 0 elif .distro=="alpine3.24" then 1 elif .distro=="trixie" then 2 else 3 end;
 		def rowfields:
 			[
 				.tag,
@@ -127,7 +127,7 @@ matrix="$(
 			),
 			"",
 			"每个版本支持发行版：" + (
-				[ "trixie", "bookworm", "alpine3.24", "alpine3.23" ] as $canonSuites
+				[ "trixie", "bookworm", "alpine3.25", "alpine3.24" ] as $canonSuites
 				| [ $all[].value.variants[] | split("/")[0] ] | unique as $presentSuites
 				| [ $canonSuites[] | select($presentSuites | index(.)) ]
 				| map("`" + . + "`") | join(" / ")

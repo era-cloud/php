@@ -12,7 +12,7 @@
 | PHP 短版本 + 变体 | `8.5-cli` | 默认 suite（trixie） |
 | 只带 suite | `8.5-trixie`、`8.5` | 默认变体（cli） |
 | 全局别名 | `8`、`latest` | 当前最新的稳定 PHP（8.6） |
-| alpine 简写 | `8.5-cli-alpine` | 最新 alpine suite（当前 alpine3.24） |
+| alpine 简写 | `8.5-cli-alpine` | 最新 alpine suite（当前 alpine3.25） |
 
 ::: warning 只在 ghcr 提供
 `cli` / `zts` 不推送到阿里云 ACR，请使用 `ghcr.io/era-cloud/php:<tag>`。
@@ -41,7 +41,7 @@ docker inspect --format '{{json .Config.Labels}}' ghcr.io/era-cloud/php:8.5-cli-
 
 | PHP | cli | zts | 发行版 |
 | --- | --- | --- | --- |
-| 8.6 | ✅ | ✅ | trixie / bookworm / alpine3.24 / alpine3.23 |
+| 8.6 | ✅ | ✅ | trixie / bookworm / alpine3.25 / alpine3.24 |
 | 8.5 | ✅ | ✅ | 同上 |
 | 8.4 | ✅ | ✅ | 同上 |
 | 8.3 | ✅ | ✅ | 同上 |

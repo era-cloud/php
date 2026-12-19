@@ -46,7 +46,7 @@ PHP 运行时的 Docker 镜像，额外带 swoole / swow 扩展，发布到两�
 :::
 
 ::: tip 两个约定
-- 不绑 PHP 版本的短 tag（`swoole`、`swoole-6.2`）指向**最新一个实际存在该扩展的 PHP 版本** + **最新 alpine suite**，当前即 PHP 8.5 + alpine3.24。
+- 不绑 PHP 版本的短 tag（`swoole`、`swoole-6.2`）指向**最新一个实际存在该扩展的 PHP 版本** + **最新 alpine suite**，当前即 PHP 8.5 + alpine3.25。
 - 所有 tag 的完整清单（含历史/已归档）见 [全部 tag 索引](/tags)。
 :::
 

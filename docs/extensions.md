@@ -26,7 +26,7 @@ pre-release tag，实际安装的是 `swow-extension` 的 develop 分支 HEAD（
 
 ```bash
 # 轨道级（不绑 PHP 版本，指向最新可用 PHP + 最新 alpine）
-swoole                 # 最新可用：php 8.5 + swoole 6.2.6 + alpine3.24
+swoole                 # 最新可用：php 8.5 + swoole 6.2.6 + alpine3.25
 swoole-6               # 扩展 major
 swoole-6.2             # 扩展 major.minor
 swoole-6.2.6           # 扩展完整版本
@@ -38,7 +38,7 @@ swoole-6.2.6           # 扩展完整版本
 
 # 再做 suite 组合
 8.5-swoole-6.2-trixie
-8.5-swoole-6.2.6-alpine3.24
+8.5-swoole-6.2.6-alpine3.25
 
 # PHP 完整版本 + 扩展完整版本（最精确）
 8.5.13-swoole-6.2.6
