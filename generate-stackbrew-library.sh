@@ -207,14 +207,21 @@ for version; do
 		dir="$version/$dir"
 		[ -f "$dir/Dockerfile" ] || continue
 
-		variantAliases=( "${versionAliases[@]/%/-$variant}" )
-		if [ "$variant" = 'cli' ] && [ "$cliIsZts" = 'true' ]; then
-			variantAliases+=( "${versionAliases[@]/%/-zts}" )
-		fi
-		variantAliases=( "${variantAliases[@]//latest-/}" )
+		if [ -n "${extTagsForVariant[$variant]:-}" ]; then
+			# 扩展变体不继承全局别名（8 / latest / 8-swow / swow-alpine 等），
+			# 否则 8.6-swow 的 latest-swow 会变成 swow，与扩展轨的版本无关 tag 冲突；
+			# 跨 PHP 版本的短 tag（swow / swow-2.2 …）只由下方扩展 tag 逻辑在默认 alpine 上生成。
+			variantAliases=( "$fullVersion-$variant" "$version-$variant" )
+		else
+			variantAliases=( "${versionAliases[@]/%/-$variant}" )
+			if [ "$variant" = 'cli' ] && [ "$cliIsZts" = 'true' ]; then
+				variantAliases+=( "${versionAliases[@]/%/-zts}" )
+			fi
+			variantAliases=( "${variantAliases[@]//latest-/}" )
 
-		if [ "$variant" = 'cli' ]; then
-			variantAliases+=( "${versionAliases[@]}" )
+			if [ "$variant" = 'cli' ]; then
+				variantAliases+=( "${versionAliases[@]}" )
+			fi
 		fi
 
 		suiteVariantAliases=( "${variantAliases[@]/%/-$suite}" )
