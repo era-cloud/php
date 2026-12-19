@@ -47,7 +47,7 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 ### 稳定轨
 | PHP | cli | zts | swoole | swow | thread |
 |-----|-----|-----|-----|-----|-----|
-| **8.6** (8.6.1) | ✅ | ✅ | — | — | — |
+| **8.6** (8.6.1) | ✅ | ✅ | — | ✅ | — |
 | **8.5** (8.5.14) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **8.4** (8.4.29) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **8.3** (8.3.38) | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -56,13 +56,13 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 ### 预发布轨
 | PHP | swoole-rc | swow-rc |
 |-----|-----|-----|
-| **8.6** (8.6.1) | — | — |
+| **8.6** (8.6.1) | — | ✅ |
 | **8.5** (8.5.14) | ✅ | ✅ |
 | **8.4** (8.4.29) | ✅ | ✅ |
 | **8.3** (8.3.38) | ✅ | ✅ |
 | **8.2** (8.2.37) | ✅ | ✅ |
 
-每个版本支持发行版：`trixie` / `bookworm` / `alpine3.25` / `alpine3.24`（共 120 个变体）。
+每个版本支持发行版：`trixie` / `bookworm` / `alpine3.25` / `alpine3.24`（共 128 个变体）。
 <!-- VERSION-MATRIX-END -->
 
 ## 扩展版本
@@ -73,7 +73,7 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 - `php-ds/ext-ds` — stable: **v2.0.0**
 - `phpredis/phpredis` — stable: **6.3.0** ｜ pre-release: 6.4.0RC3
 - `swoole/swoole` — stable: **v6.3.2** ｜ pre-release: v6.3.0-rc2
-- `swow/swow-extension` — stable: **v1.6.2** ｜ pre-release: v2.0.0-alpha.3
+- `swow/swow-extension` — stable: **v2.2.0** ｜ pre-release: v2.0.0-alpha.3
 <!-- EXT-VERSIONS-END -->
 
 变体说明：
