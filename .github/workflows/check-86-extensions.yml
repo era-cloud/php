@@ -1,9 +1,12 @@
 name: Check PHP 8.6 Extension Support
 
-# 每周检查 swoole / swow 是否已经能编译到 PHP 8.6。
-# 背景：8.6 目前只出 cli / zts，因为这两个扩展还没有可编译于 8.6 的版本
-# （swoole master 的 composer.json 明写 php <8.6）。等这里变绿并开 issue 后，
-# 把 versions.sh 里的 IN("8.2", "8.3", "8.4", "8.5") 条件去掉即可恢复 5 个变体。
+# 每周检查 swoole / swow 上游主干是否已经能编译到 PHP 8.6。
+# 背景：8.6 目前只出 cli / zts，因为 swoole / swow 还需要适配。
+# - 探测方式：在 8.6-cli-trixie 镜像里从源码 clone + 编译。
+#   （之前用 PIE 装 Packagist 包会解析到旧 tag，不代表上游主干进度）
+# - 结果写入跟踪 issue「PHP 8.6 扩展适配进度（swoole / swow）」；
+#   任一扩展就绪时另外开 reminder issue 并推飞书。
+# - 注意：镜像 tag 用 8.6（GA），不是已不存在的 8.6-rc。
 
 on:
   schedule:
@@ -26,39 +29,32 @@ jobs:
     env:
       IMAGE: ghcr.io/era-cloud/php:8.6-cli-trixie
     steps:
+      - uses: actions/checkout@v7
       - name: Login to ghcr
         run: docker login --username '${{ github.actor }}' --password '${{ secrets.GITHUB_TOKEN }}' ghcr.io
       - name: Pull PHP 8.6 probe image
         run: docker pull "$IMAGE"
       - name: Probe extensions
         id: probe
+        env:
+          STATUS_FILE: ${{ runner.temp }}/php86-status.md
+        run: ./.github/scripts/probe-86.sh
+      - name: Write step summary
+        run: cat "${{ runner.temp }}/php86-status.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Update tracking issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          ready=""
-          # 与 Dockerfile-linux.template 里各变体的构建依赖保持一致
-          SWOOLE_DEPS='libbrotli-dev libc-ares-dev libcurl4-openssl-dev libpq-dev libsqlite3-dev libssl-dev libzstd-dev'
-          SWOW_DEPS='libbz2-dev libffi-dev libicu-dev libpng-dev libpq-dev libtidy-dev libxml2-dev libzip-dev libc-ares-dev libssl-dev libcurl4-openssl-dev'
-
-          probe() { # <name> <package> <deps> <configure options...>
-            local name="$1" pkg="$2" deps="$3"; shift 3
-            if docker run --rm --entrypoint bash "$IMAGE" -euc "
-                apt-get update -qq
-                apt-get install -y -qq --no-install-recommends git $deps
-                pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension '$pkg' $*
-              " > "/tmp/$name.log" 2>&1; then
-              echo "::notice title=$name::$pkg 已可在 PHP 8.6 上编译"
-              ready="$ready $name"
-            else
-              echo "::warning title=$name::$pkg 仍无法在 PHP 8.6 上编译"
-              tail -20 "/tmp/$name.log" || true
-            fi
-          }
-
-          probe swoole swoole/swoole "$SWOOLE_DEPS" \
-            --enable-swoole-curl --enable-cares --enable-brotli \
-            --enable-swoole-pgsql --enable-swoole-sqlite --with-openssl-dir=/usr
-          probe swow swow/swow-extension "$SWOW_DEPS"
-
-          echo "ready=$(echo $ready)" >> "$GITHUB_OUTPUT"
+          status_file="${{ runner.temp }}/php86-status.md"
+          title='PHP 8.6 扩展适配进度（swoole / swow）'
+          num="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --search 'in:title PHP 8.6 扩展适配进度' --json number --jq '.[0].number // empty')"
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --repo "$GITHUB_REPOSITORY" --body-file "$status_file"
+            echo "已更新跟踪 issue #$num"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file "$status_file"
+          fi
       - name: Notify Feishu
         if: steps.probe.outputs.ready != ''
         env:
@@ -69,7 +65,7 @@ jobs:
             echo "::warning title=FEISHU_WEBHOOK 未配置::跳过飞书推送"
             exit 0
           fi
-          text="【era-cloud/php】PHP 8.6 扩展已可编译：${READY}。可以恢复 8.6 的 swoole/swow/thread 变体（详见 auto issue / versions.sh）"
+          text="【era-cloud/php】PHP 8.6 扩展已可编译并加载：${READY}。可以按需恢复 8.6 对应变体（详见跟踪 issue / versions.sh）"
           payload="$(jq -n --arg t "$text" '{msg_type: "text", content: {text: $t}}')"
           curl -sS -X POST -H 'Content-Type: application/json' -d "$payload" "$WEBHOOK" > /dev/null
           echo "feishu 已推送"
@@ -77,19 +73,21 @@ jobs:
         if: steps.probe.outputs.ready != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          READY: ${{ steps.probe.outputs.ready }}
         run: |
-          ready='${{ steps.probe.outputs.ready }}'
-          title="PHP 8.6 扩展已就绪（$ready），可以恢复变体"
+          title="PHP 8.6 扩展已就绪（${READY}），可以按需开放 8.6 变体"
           if [ "$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title PHP 8.6 扩展已就绪" --json number --jq 'length')" -eq 0 ]; then
             gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$(cat <<EOF
-          自动检查发现以下扩展已能在 PHP 8.6 上编译：\`$ready\`
+          自动检查（从上游主干源码编译）发现以下扩展已能在 PHP 8.6 上编译并加载：\`${READY}\`
 
-          可以考虑把它们在 8.6 上重新启用：
+          后续动作：
 
-          - 从 \`versions.sh\` 的变体列表里去掉 \`IN("8.2", "8.3", "8.4", "8.5")\` 条件
-            （即 8.6+ 也生成 \`swoole\` / \`swow\` / \`thread\`）
-          - 运行 ./update.sh 重新生成（或依次 ./versions.sh、./apply-templates.sh）
-          - 本地构建验证后推送
+          - 在 \`versions.sh\` 中为 8.6 放开已就绪扩展对应的变体（当前 8.6 只有 \`cli\` / \`zts\`）：
+            - swow 就绪 → 放开 \`swow\`（可另评估 \`swow-rc\`）
+            - swoole 就绪 → 放开 \`swoole\` 与 \`thread\`（thread 依赖 zts base）
+          - swow 注意：\`extensions.json\` 的 stable 仍 pin 在 v1.6.2（跨大版本保护只 warning 不自动升），
+            支持 PHP 8.6 的是上游 v2.2.0+；需人工确认是否将 8.2–8.5 一起升到 v2.x，或为 8.6 单独 pin。
+          - 运行 \`./update.sh\` 重新生成 Dockerfile，本地构建验证后推送。
 
           该 issue 由 \`.github/workflows/check-86-extensions.yml\` 自动创建。
           EOF
