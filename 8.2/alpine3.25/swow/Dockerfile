@@ -16,7 +16,7 @@ FROM ghcr.io/era-cloud/php:8.2-cli-alpine3.25
 LABEL cn.era-cloud.layer="extension" \
       cn.era-cloud.base="ghcr.io/era-cloud/php:8.2-cli-alpine3.25" \
       cn.era-cloud.ext.swoole="v6.3.2" \
-      cn.era-cloud.ext.swow="v1.6.2" \
+      cn.era-cloud.ext.swow="v2.2.0" \
       cn.era-cloud.ext.swoole-rc="v6.3.0-rc2" \
       cn.era-cloud.ext.swow-rc="v2.0.0-alpha.3"
 
@@ -41,7 +41,7 @@ RUN set -ex; \
 	$EXT_BUILD_LIBS; \
 	docker-php-source extract; \
 	docker-php-source delete; \
-	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'swow/swow-extension:dev-develop#a20ad19f7c548f5b49a836cd99957928ccb27f46'; \
+	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'swow/swow-extension:dev-develop#0f736c3e78585fb85b2ff7860f17483eafcd1505'; \
 	echo "memory_limit=1G" >  /usr/local/etc/php/conf.d/00-default.ini; \
 	echo "opcache.enable_cli = 'On'" >>  /usr/local/etc/php/conf.d/50-opcache.ini; \
 	echo "extension=swow.so" > /usr/local/etc/php/conf.d/docker-php-ext-swow.ini; \

@@ -16,7 +16,7 @@ FROM ghcr.io/era-cloud/php:8.2-cli-alpine3.24
 LABEL cn.era-cloud.layer="extension" \
       cn.era-cloud.base="ghcr.io/era-cloud/php:8.2-cli-alpine3.24" \
       cn.era-cloud.ext.swoole="v6.3.2" \
-      cn.era-cloud.ext.swow="v1.6.2" \
+      cn.era-cloud.ext.swow="v2.2.0" \
       cn.era-cloud.ext.swoole-rc="v6.3.0-rc2" \
       cn.era-cloud.ext.swow-rc="v2.0.0-alpha.3"
 

@@ -106,17 +106,30 @@ probe swow swow/swow-extension develop "$SWOW_DEPS"
 if [ -s "$rows_file" ]; then cat "$rows_file" >> "$STATUS_FILE"; fi
 if [ -s "$details_file" ]; then cat "$details_file" >> "$STATUS_FILE"; fi
 ready="$(echo $ready)"
+enabled86="$(jq -r '.["8.6"].variants // [] | map(split("/")[1]) | unique | join(" / ")' versions.json 2>/dev/null || echo '?')"
+enabled86_lines="$(jq -r '.["8.6"].variants // [] | map(split("/")[1])' versions.json 2>/dev/null || true)"
+notify=""
+for ext in $ready; do
+	if ! grep -qx "$ext" <<< "$enabled86_lines"; then
+		notify="$notify $ext"
+	fi
+done
+notify="$(echo $notify)"
 {
 	echo
 	echo "**本次探测就绪**：\`${ready:-无}\`"
+	echo "- **8.6 当前已开放变体**：\`${enabled86}\`"
+	echo "- **已就绪但 8.6 尚未启用**：\`${notify:-无}\`"
 	echo
 	echo "## 待处理 / 后续动作"
 	echo
-	echo "- 当前 fork 的 8.6 仍只生成 \`cli\` / \`zts\`（\`versions.sh\` 的 \`IN(\"8.2\", \"8.3\", \"8.4\", \"8.5\")\` 限制），需等扩展就绪后再放开。"
-	echo "- \`swow\` 就绪：\`extensions.json\` 的 swow stable 仍 pin 在 **v1.6.2**（2025-11）；上游 v2.x 是跨大版本、\`extensions.sh\` 只 warning 不自动升。支持 PHP 8.6 的是 **v2.2.0**（2026-12-03），需人工确认是否把 8.2–8.5 的 swow 一起升到 v2，或为 8.6 单独 pin。"
-	echo "- \`swoole\` 就绪：可同时放开 8.6 的 \`swoole\` 与 \`thread\`（thread 依赖 zts 变体）。"
-	echo "- 上游跟踪：swoole/swoole#6576（Support PHP 8.6，已关闭：维护者表示有计划但目前优先级不高）；swow/swow#295（Fix PHP 8.6 compatibility）、swow v2.2.0 发布说明（支持 PHP 8.6 \`Io\\Poll\`）。"
+	echo "- 当前 8.6 已开放：\`$enabled86\`（base 为 cli/zts；扩展为 swow/swow-rc）。"
+	echo "- 待续：swoole/swoole 仍未适配 PHP 8.6（#6576 已关闭：维护者表示有计划但目前优先级不高）；就绪后可同时放开 8.6 的 \`swoole\` 与 \`thread\`（thread 依赖 zts base）。"
+	echo "- swow stable 已升到 v2.2.0（PHP 8.6 所需）；后续跨大版本升级仍由 extensions.sh 保护、需人工确认。"
+	echo "- 上游跟踪：swoole/swoole#6576（Support PHP 8.6）；swow/swow#295（Fix PHP 8.6 compatibility）、swow v2.2.0 发布说明（支持 PHP 8.6 \`Io\\Poll\`）。"
 } >> "$STATUS_FILE"
 
 echo "ready=$ready" >> "${GITHUB_OUTPUT:-/dev/null}"
+echo "notify=$notify" >> "${GITHUB_OUTPUT:-/dev/null}"
 echo "ready=$ready"
+echo "notify=$notify"

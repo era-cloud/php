@@ -13,7 +13,7 @@
 
 | 项 | 值 |
 |---|---|
-| 变体 | 120（8.2–8.5 各 28：cli/zts/swoole/swoole-rc/swow/swow-rc/thread × 4 suite；8.6 的 8：cli/zts） |
+| 变体 | 128（8.2–8.5 各 28：cli/zts/swoole/swoole-rc/swow/swow-rc/thread × 4 suite；8.6 的 16：cli/zts/swow/swow-rc） |
 | 结构 | 单层：每个变体各自编译 PHP |
 | registry tag | 4279（含历史） |
 | 扩展版本 | `extensions.json`（commit-sha pin）+ `cn.era-cloud.ext.*` label |

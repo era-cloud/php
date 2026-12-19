@@ -115,14 +115,17 @@ for version in "${versions[@]}"; do
 					) as $suite
 					| (
 						"cli",
-						# swoole / swow 尚无任何可编译于 PHP 8.6 的版本（swoole 源码里 #error require PHP <= 8.5），
-						# thread 依赖 swoole 线程模式，因此 8.6+ 只保留 cli 与 zts。
+						# 8.6+：swow 已适配（v2.2.0），开放 swow / swow-rc；
+						# swoole / thread 尚无支持 8.6 的版本（swoole 源码里 #error require PHP <= 8.5）。
 						# 扩展 RC 轨按 extensions.json 里是否存在 rc 决定是否生成。
 						(if env.rcVersion | IN("8.2", "8.3", "8.4", "8.5") then
 							"zts", "swoole", "swow", "thread",
 							(if env.has_swoole_rc == "1" then "swoole-rc" else empty end),
 							(if env.has_swow_rc == "1" then "swow-rc" else empty end)
-						 else "zts" end),
+						 else
+							"zts", "swow",
+							(if env.has_swow_rc == "1" then "swow-rc" else empty end)
+						 end),
 						empty
 					) as $variant
 					| "\($suite)/\($variant)"

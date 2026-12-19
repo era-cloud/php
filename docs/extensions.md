@@ -65,7 +65,7 @@ docker inspect --format '{{json .Config.Labels}}' ghcr.io/era-cloud/php:8.5-swoo
 
 | PHP | swoole | swoole-rc | swow | swow-rc | thread |
 | --- | --- | --- | --- | --- | --- |
-| 8.6 | — | — | — | — | — |
+| 8.6 | — | — | ✅ | ✅ | — |
 | 8.5 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 8.4 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 8.3 | ✅ | ✅ | ✅ | ✅ | ✅ |

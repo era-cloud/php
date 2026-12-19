@@ -47,7 +47,7 @@ docker inspect --format '{{json .Config.Labels}}' ghcr.io/era-cloud/php:8.5-cli-
 | 8.3 | ✅ | ✅ | 同上 |
 | 8.2 | ✅ | ✅ | 同上 |
 
-8.6 目前只有 `cli` / `zts`：swoole 还没有支持 PHP 8.6 的版本。
+8.6 目前提供 `cli` / `zts`，并已开放扩展层 `swow` / `swow-rc`（上游 swow v2.2.0 起支持 PHP 8.6）；`swoole` / `thread` 尚无支持 8.6 的版本。
 
 ## tag 列表
 

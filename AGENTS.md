@@ -65,10 +65,10 @@
 | PHP | 变体 |
 |---|---|
 | 8.2 / 8.3 / 8.4 / 8.5 | `cli` `swoole` `zts` `swow` `thread` |
-| 8.6+（当前 8.6-rc） | 仅 `cli` `zts` |
+| 8.6（当前） | `cli` `zts` `swow` `swow-rc` |
 
-- 8.6 没有 `swoole` / `swow` / `thread`：**不存在任何可编译于 PHP 8.6 的版本**。swoole master 的 `composer.json` 明写 `php >=8.2 <8.6`；swow 的 develop 也挂在 `zend_parse_arg_str_weak` / `XtOffsetOf` 上。不是版本选择问题，等上游适配后再加。
-- 变体列表在 `versions.sh` 的 jq 里控制（`IN("8.2", "8.3", "8.4", "8.5")` 条件）。`.github/workflows/check-86-extensions.yml` 每周会用已发布的 8.6 镜像实编译 swoole / swow，能编过就自动开 issue 提醒恢复。
+- 8.6 还没有 `swoole` / `thread`：swoole master 的 `composer.json` 仍写 `php >=8.2 <8.6`，源码里 `#error "require PHP version 8.5 or earlier"`。swow v2.2.0（2026-12）已支持 PHP 8.6，8.6 已开放 `swow` / `swow-rc`。
+- 变体列表在 `versions.sh` 的 jq 里控制（`IN("8.2", "8.3", "8.4", "8.5")` 条件；else 分支为 8.6 的 `zts` / `swow` / `swow-rc`）。`.github/workflows/check-86-extensions.yml` 每周从上游主干源码实编译 swoole / swow，结果写入跟踪 issue #8；仅当发现「已就绪但 8.6 尚未启用」的扩展时才推飞书 + 开 reminder issue。
 
 ### 扩展安装（PIE）
 
@@ -147,8 +147,8 @@
 
 ### 扩展 RC 轨
 
-- 变体名：`swoole-rc` / `thread-rc` / `swow-rc`，只在 `extensions.json` 里对应包存在 `rc` 且该 PHP 版本可用时生成（8.2–8.5；8.6 无 swoole）。
+- 变体名：`swoole-rc` / `swow-rc`，只在 `extensions.json` 里对应包存在 `rc` 且该 PHP 版本可用时生成（8.2–8.5 有 `swoole-rc`/`swow-rc`；8.6 仅有 `swow-rc`）。`thread-rc` 已移除（swoole RC 不支持线程模式）。
 - `swow` 的 pre-release 发布在核心仓库 `swow/swow`（v2.0.0-alpha.3），`swow-extension` 只有 v0.2.0-alpha.1：
   `extensions.sh` 对 swow 特殊处理 —— 版本号取核心仓 tag，ref 指 `swow-extension` 的 develop HEAD。
-- 变体矩阵：8.2–8.5 各 32 个（cli/zts + swoole/swow/thread + 三条 rc 轨 × 4 suite），8.6 为 8 个，合计 136。
+- 变体矩阵：8.2–8.5 各 28 个（cli/zts + swoole/swow/thread + swoole-rc/swow-rc × 4 suite，共 112），8.6 为 16 个（cli/zts/swow/swow-rc × 4 suite），合计 128。
 - README 版本矩阵的列顺序：cli / zts / swoole / swoole-rc / swow / swow-rc / thread / thread-rc。

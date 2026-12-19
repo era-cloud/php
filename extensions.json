@@ -49,8 +49,8 @@
       "version": "v2.0.0-alpha.3"
     },
     "stable": {
-      "ref": "dev-develop#a20ad19f7c548f5b49a836cd99957928ccb27f46",
-      "version": "v1.6.2"
+      "ref": "dev-develop#0f736c3e78585fb85b2ff7860f17483eafcd1505",
+      "version": "v2.2.0"
     }
   }
 }
