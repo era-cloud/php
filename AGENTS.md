@@ -16,6 +16,7 @@
   `FROM ghcr.io/era-cloud/php:<ver>-<cli|zts>-<suite>`，只装扩展本体。
   → 扩展版本升级不再重编 PHP（~10 分钟 → ~1 分钟）。
 - 扩展变体目录**只保留 Dockerfile**（`docker-php-*` 全部继承自 base）。
+- 扩展变体的 `Dockerfile-ext.template` label **只写自身安装的扩展版本**（`swoole` / `thread` → `cn.era-cloud.ext.swoole`，`swoole-rc` → `cn.era-cloud.ext.swoole-rc`，`swow` → `cn.era-cloud.ext.swow`，`swow-rc` → `cn.era-cloud.ext.swow-rc`），否则任一扩展升级都会改变所有扩展变体 Dockerfile，触发全量扩展层重建。
 - CI 分两阶段：`build-base` → `build-ext`（`needs`），base 构建后**立即同步 ghcr 别名**
   （扩展层的 FROM 是短别名，mirror job 太晚）。
 - 扩展层的 `changed` 判断必须连带其 base 变体目录（见 `.github/scripts/variant-changed.sh`），
@@ -35,11 +36,13 @@
   - `thread` 复用 swoole 的版本号（`thread` / `thread-6.2.6`）。
 - 一个变体的**第一个 tag** 必须保持 `<phpFull>-<variant>-<suite>`：它是 `matrix.name`，
   也是 `.build-state.json` / `.image-metrics.json` 的键，改动会打乱增量构建。
-- tag 数与 registry 规模：当前规则 **846** 个（原 448）；registry 总量见文档站。
+- tag 数与 registry 规模：当前规则 **905** 个（原 448）；registry 总量见文档站。
 
 ## 文档站（docs/，GitHub Pages）
 
-- VitePress（中文、pnpm），站点根目录 `docs/`，线上 <https://era-cloud.github.io/php/>。
+- VitePress（中英双语、pnpm），站点根目录 `docs/`，线上 <https://era-cloud.github.io/php/>。
+  - 中文为根 locale（`docs/index.md` 等），英文在 `docs/en/`；`docs/.vitepress/config.ts` 的 `locales` 配置两套 nav/sidebar/search。
+  - `TagTable.vue` 通过 `useData().site.lang` 判断并切换表头/筛选/分页文案；新增文档页需同时维护中英两份。
 - `docs/scripts/collect.mjs`：拉 ghcr 包版本全量 tag + 合并 `versions.json` / `extensions.json` /
   `.image-metrics.json` / `.build-state.json`，输出 `docs/public/data/*.json`（已 gitignore）；
   **无 token / API 失败时自动降级**为仓库内数据。
@@ -142,7 +145,7 @@
   - 连续失败（限流/网络）时保留原值，不会把 pin 清空
 - 模板用 `env.ext_*` 渲染 `pie install 'pkg:dev-branch#sha'`；`update.sh` 已把 `./extensions.sh` 加在 `versions.sh` 之后。
 - **PIE 不能按 tag 安装**（`pkg:6.2.6` / `pkg:v6.2.6` 都会报找不到），所以统一用 commit-sha pin。
-- 每个镜像写入 `cn.era-cloud.ext.<name>` label（可读版本号），`docker inspect` 可追溯。
+- 每个扩展变体只写入自身安装的扩展 `cn.era-cloud.ext.<name>` label（可读版本号）；base 镜像写核心第三方扩展 label。`docker inspect` 可追溯。
 - README 的「扩展版本」区块由 `update-readme.sh` 从 extensions.json 生成（`<!-- EXT-VERSIONS-START/END -->`）。
 
 ### 扩展 RC 轨

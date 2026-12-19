@@ -61,6 +61,10 @@ docker inspect --format '{{json .Config.Labels}}' ghcr.io/era-cloud/php:8.5-swoo
 
 会输出这一层基于哪个 base tag 构建，以及扩展的实际版本。
 
+每个扩展变体只写自身安装的扩展 label：`swoole` / `thread` → `cn.era-cloud.ext.swoole`，
+`swoole-rc` → `cn.era-cloud.ext.swoole-rc`，`swow` → `cn.era-cloud.ext.swow`，
+`swow-rc` → `cn.era-cloud.ext.swow-rc`。
+
 ## 支持矩阵
 
 | PHP | swoole | swoole-rc | swow | swow-rc | thread |

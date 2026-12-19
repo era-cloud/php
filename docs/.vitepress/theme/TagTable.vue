@@ -1,10 +1,87 @@
 <script setup>
 import { ref, computed, watch, onMounted } from 'vue'
-import { withBase } from 'vitepress'
+import { useData, withBase } from 'vitepress'
 
 const props = defineProps({
   layer: { type: String, default: '' }, // '' | 'base' | 'ext'
 })
+
+const { site } = useData()
+const isEn = computed(() => (site.value.lang || 'zh-CN').startsWith('en'))
+
+const messages = {
+  zh: {
+    placeholder: '搜索 tag / PHP / 变体 / suite',
+    allPhp: '全部 PHP',
+    allVariant: '全部变体',
+    allSuite: '全部 suite',
+    includeArchived: '含历史 tag',
+    onlyVuln: '只看有 CRITICAL/HIGH',
+    clear: '清空',
+    loadError: '数据加载失败：',
+    loadErrorHint: '（页面仍可阅读，表格需等下一次构建刷新）',
+    loading: '加载中…',
+    totalPrefix: '共 ',
+    tagSuffix: ' 个 tag',
+    inclHistory: '（含历史）',
+    sourceLabel: '数据源：',
+    unknown: '未知',
+    updatedAt: '，更新于 ',
+    colTag: 'tag',
+    colPhp: 'PHP 版本',
+    colVariant: '变体',
+    colSuite: 'suite',
+    colExt: '扩展版本',
+    colBased: '基于',
+    colSecurity: '安全',
+    colSize: '内容大小',
+    colDownload: '下载',
+    colBuilt: '构建时间',
+    archived: '历史',
+    clean: '无',
+    prev: '上一页',
+    next: '下一页',
+    pagePrefix: '第 ',
+    pageSuffix: ' 页',
+    first: '回到首页',
+  },
+  en: {
+    placeholder: 'Search tags / PHP / variant / suite',
+    allPhp: 'All PHP',
+    allVariant: 'All variants',
+    allSuite: 'All suites',
+    includeArchived: 'Include archived tags',
+    onlyVuln: 'Critical/High only',
+    clear: 'Clear',
+    loadError: 'Failed to load data: ',
+    loadErrorHint: ' (content remains readable; the table refreshes on the next build)',
+    loading: 'Loading…',
+    totalPrefix: '',
+    tagSuffix: ' tags',
+    inclHistory: ' (including archived)',
+    sourceLabel: 'Source: ',
+    unknown: 'unknown',
+    updatedAt: ', updated ',
+    colTag: 'tag',
+    colPhp: 'PHP version',
+    colVariant: 'Variant',
+    colSuite: 'suite',
+    colExt: 'Extension',
+    colBased: 'Based on',
+    colSecurity: 'Security',
+    colSize: 'Content size',
+    colDownload: 'Download',
+    colBuilt: 'Built',
+    archived: 'archived',
+    clean: 'none',
+    prev: 'Previous',
+    next: 'Next',
+    pagePrefix: 'Page ',
+    pageSuffix: '',
+    first: 'First page',
+  },
+}
+const t = computed(() => (isEn.value ? messages.en : messages.zh))
 
 const current = ref([])
 const archived = ref([])
@@ -95,41 +172,41 @@ const reset = () => {
 
 <template>
   <div class="tag-toolbar">
-    <input v-model="fQ" placeholder="搜索 tag / PHP / 变体 / suite" />
-    <select v-model="fPhp"><option value="">全部 PHP</option><option v-for="p in phps" :key="p" :value="p">{{ p }}</option></select>
-    <select v-model="fVariant"><option value="">全部变体</option><option v-for="v in variants" :key="v" :value="v">{{ v }}</option></select>
-    <select v-model="fSuite"><option value="">全部 suite</option><option v-for="s in suites" :key="s" :value="s">{{ s }}</option></select>
-    <label class="archived"><input type="checkbox" v-model="showArchived" /> 含历史 tag</label>
-    <label class="archived"><input type="checkbox" v-model="onlyVuln" /> 只看有 CRITICAL/HIGH</label>
-    <button @click="reset">清空</button>
+    <input v-model="fQ" :placeholder="t.placeholder" />
+    <select v-model="fPhp"><option value="">{{ t.allPhp }}</option><option v-for="p in phps" :key="p" :value="p">{{ p }}</option></select>
+    <select v-model="fVariant"><option value="">{{ t.allVariant }}</option><option v-for="v in variants" :key="v" :value="v">{{ v }}</option></select>
+    <select v-model="fSuite"><option value="">{{ t.allSuite }}</option><option v-for="s in suites" :key="s" :value="s">{{ s }}</option></select>
+    <label class="archived"><input type="checkbox" v-model="showArchived" /> {{ t.includeArchived }}</label>
+    <label class="archived"><input type="checkbox" v-model="onlyVuln" /> {{ t.onlyVuln }}</label>
+    <button @click="reset">{{ t.clear }}</button>
   </div>
 
-  <p v-if="error" class="warn">数据加载失败：{{ error }}（页面仍可阅读，表格需等下一次构建刷新）</p>
-  <p v-else-if="loading">加载中…</p>
+  <p v-if="error" class="warn">{{ t.loadError }}{{ error }}{{ t.loadErrorHint }}</p>
+  <p v-else-if="loading">{{ t.loading }}</p>
   <p v-else class="meta">
-    共 <strong>{{ filtered.length }}</strong> 个 tag<template v-if="showArchived">（含历史）</template>（数据源：{{ source || '未知' }}<template v-if="generatedAt">，更新于 {{ generatedAt }}</template>）
+    {{ t.totalPrefix }}<strong>{{ filtered.length }}</strong>{{ t.tagSuffix }}<template v-if="showArchived">{{ t.inclHistory }}</template>{{ t.sourceLabel }}{{ source || t.unknown }}<template v-if="generatedAt">{{ t.updatedAt }}{{ generatedAt }}</template>
   </p>
 
   <table v-if="!loading && !error">
     <thead>
       <tr>
-        <th>tag</th>
-        <th>PHP 版本</th>
-        <th>变体</th>
-        <th>suite</th>
-        <th>扩展版本</th>
-        <th>基于</th>
-        <th>安全</th>
-        <th>内容大小</th>
-        <th>下载</th>
-        <th>构建时间</th>
+        <th>{{ t.colTag }}</th>
+        <th>{{ t.colPhp }}</th>
+        <th>{{ t.colVariant }}</th>
+        <th>{{ t.colSuite }}</th>
+        <th>{{ t.colExt }}</th>
+        <th>{{ t.colBased }}</th>
+        <th>{{ t.colSecurity }}</th>
+        <th>{{ t.colSize }}</th>
+        <th>{{ t.colDownload }}</th>
+        <th>{{ t.colBuilt }}</th>
       </tr>
     </thead>
     <tbody>
       <tr v-for="r in pageRows" :key="r.tag" :class="{ archived: r.archived }">
         <td>
           <code>{{ r.tag }}</code>
-          <span v-if="r.archived" class="badge">历史</span>
+          <span v-if="r.archived" class="badge">{{ t.archived }}</span>
           <div v-if="r.ambiguous" class="resolve">→ {{ resolvedName(r) }}</div>
         </td>
         <td><strong>{{ r.php_full || '—' }}</strong></td>
@@ -142,7 +219,7 @@ const reset = () => {
           <template v-else>
             <span v-if="r.critical" class="crit">C{{ r.critical }}</span>
             <span v-if="r.high" class="high">H{{ r.high }}</span>
-            <span v-if="!r.critical && !r.high" class="clean">无</span>
+            <span v-if="!r.critical && !r.high" class="clean">{{ t.clean }}</span>
           </template>
         </td>
         <td>{{ mb(r.size_uncompressed) }}</td>
@@ -153,10 +230,10 @@ const reset = () => {
   </table>
 
   <div v-if="!loading && !error && totalPages > 1" class="pager">
-    <button :disabled="page <= 1" @click="page = page - 1">上一页</button>
-    <span>第 {{ page }} / {{ totalPages }} 页</span>
-    <button :disabled="page >= totalPages" @click="page = page + 1">下一页</button>
-    <button @click="page = 1">回到首页</button>
+    <button :disabled="page <= 1" @click="page = page - 1">{{ t.prev }}</button>
+    <span>{{ t.pagePrefix }}{{ page }} / {{ totalPages }}{{ t.pageSuffix }}</span>
+    <button :disabled="page >= totalPages" @click="page = page + 1">{{ t.next }}</button>
+    <button @click="page = 1">{{ t.first }}</button>
   </div>
 </template>
 
