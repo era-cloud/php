@@ -144,7 +144,7 @@
   - 跨大版本（6.x→7.x）不自动升，只打 warning
   - 无纯正式版的包（如 igbinary）回退到最新版本
   - 连续失败（限流/网络）时保留原值，不会把 pin 清空
-- 模板用 `env.ext_*` 渲染 `pie install 'pkg:dev-branch#sha'`；`update.sh` 已把 `./extensions.sh` 加在 `versions.sh` 之后。
+- 模板用 `env.ext_*` 渲染 `pie install 'pkg:dev-branch#sha'`；`update.sh` 顺序为 `extensions.sh → versions.sh → apply-templates.sh`，保证 `extensions.json` 的 rc 变化（如 swow-rc 恢复）能在同一轮反映到 `versions.json` 与 Dockerfile。
 - `versions.sh` 的 `has_swow_rc` 要求 `swow` 的 `rc.ref != stable.ref`，同源时不生成 `swow-rc` 变体（避免与 stable 重复镜像和滞后的 alpha 版本号）。
 - **PIE 不能按 tag 安装**（`pkg:6.2.6` / `pkg:v6.2.6` 都会报找不到），所以统一用 commit-sha pin。
 - 每个扩展变体只写入自身安装的扩展 `cn.era-cloud.ext.<name>` label（可读版本号）；base 镜像写核心第三方扩展 label。`docker inspect` 可追溯。
