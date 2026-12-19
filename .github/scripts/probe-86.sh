@@ -107,7 +107,7 @@ if [ -s "$rows_file" ]; then cat "$rows_file" >> "$STATUS_FILE"; fi
 if [ -s "$details_file" ]; then cat "$details_file" >> "$STATUS_FILE"; fi
 ready="$(echo $ready)"
 enabled86="$(jq -r '.["8.6"].variants // [] | map(split("/")[1]) | unique | join(" / ")' versions.json 2>/dev/null || echo '?')"
-enabled86_lines="$(jq -r '.["8.6"].variants // [] | map(split("/")[1])' versions.json 2>/dev/null || true)"
+enabled86_lines="$(jq -r '.["8.6"].variants // [] | map(split("/")[1])[]' versions.json 2>/dev/null || true)"
 notify=""
 for ext in $ready; do
 	if ! grep -qx "$ext" <<< "$enabled86_lines"; then
