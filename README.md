@@ -71,7 +71,7 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 - `igbinary/igbinary` — stable: **3.2.17RC1** ｜ pre-release: 3.2.17RC1
 - `msgpack/msgpack-php` — stable: **v3.0.1**
 - `php-ds/ext-ds` — stable: **v2.0.0**
-- `phpredis/phpredis` — stable: **6.3.0** ｜ pre-release: 6.4.0RC3
+- `phpredis/phpredis` — stable: **6.4.0** ｜ pre-release: 6.4.0RC3
 - `swoole/swoole` — stable: **v6.3.2** ｜ pre-release: v6.3.0-rc2
 - `swow/swow-extension` — stable: **v2.2.0** ｜ pre-release: v2.0.0-alpha.3
 <!-- EXT-VERSIONS-END -->
@@ -93,111 +93,111 @@ docker pull crpi-ae6l51vlbqurnd6c.cn-chengdu.personal.cr.aliyuncs.com/eracloud/p
 ### cli
 | tag | PHP | 发行版 | 构建时间 | 压缩大小 | 拉取大小 | 安全扫描 CRITICAL/HIGH |
 | --- | --- | --- | --- | --- | --- | --- |
-| latest | 8.6 | trixie | 2026-12-19T08:31:21Z | 180.9 MB | 176.4 MB | 1/72 |
-| 8.6-cli-trixie | 8.6 | trixie | 2026-12-19T08:31:21Z | 180.9 MB | 176.4 MB | 1/72 |
-| 8.6-cli-alpine3.25 | 8.6 | alpine3.25 | 2026-12-19T08:39:21Z | 43.6 MB | 43.2 MB | 0/3 |
-| 8.6-cli-alpine3.24 | 8.6 | alpine3.24 | 2026-12-18T03:40:14Z | 46 MB | 45.6 MB | 0/9 |
-| 8.6-cli-bookworm | 8.6 | bookworm | 2026-12-19T08:30:13Z | 168.9 MB | 164.7 MB | 4/101 |
-| 8.5-cli-alpine3.25 | 8.5 | alpine3.25 | 2026-12-19T08:31:37Z | 42.1 MB | 42.1 MB | 0/3 |
-| 8.5-cli-alpine3.24 | 8.5 | alpine3.24 | 2026-12-18T03:24:38Z | 44.5 MB | 44.6 MB | 0/9 |
-| 8.5-cli-trixie | 8.5 | trixie | 2026-12-19T08:34:05Z | 190.1 MB | 175.1 MB | 1/72 |
-| 8.5-cli-bookworm | 8.5 | bookworm | 2026-12-19T08:33:59Z | 173.8 MB | 163.4 MB | 4/101 |
-| 8.4-cli-alpine3.25 | 8.4 | alpine3.25 | 2026-12-19T08:40:53Z | 41 MB | 41.1 MB | 0/3 |
-| 8.4-cli-alpine3.24 | 8.4 | alpine3.24 | 2026-12-18T03:38:08Z | 43.4 MB | 43.5 MB | 0/9 |
-| 8.4-cli-trixie | 8.4 | trixie | 2026-12-19T08:31:20Z | 187 MB | 173.2 MB | 1/72 |
-| 8.4-cli-bookworm | 8.4 | bookworm | 2026-12-19T08:39:49Z | 165.6 MB | 161.5 MB | 4/101 |
-| 8.3-cli-alpine3.25 | 8.3 | alpine3.25 | 2026-12-19T08:32:30Z | 38.7 MB | 38.8 MB | 0/3 |
-| 8.3-cli-alpine3.24 | 8.3 | alpine3.24 | 2026-12-18T03:23:34Z | 41.1 MB | 41.1 MB | 0/9 |
-| 8.3-cli-trixie | 8.3 | trixie | 2026-12-19T08:31:50Z | 175 MB | 170.1 MB | 1/72 |
-| 8.3-cli-bookworm | 8.3 | bookworm | 2026-12-19T08:39:44Z | 170.4 MB | 158.3 MB | 4/101 |
-| 8.2-cli-alpine3.25 | 8.2 | alpine3.25 | 2026-12-19T08:39:06Z | 38.5 MB | 38.2 MB | 0/3 |
-| 8.2-cli-alpine3.24 | 8.2 | alpine3.24 | 2026-12-18T03:35:25Z | 40.6 MB | 40.6 MB | 0/9 |
-| 8.2-cli-trixie | 8.2 | trixie | 2026-12-19T08:40:53Z | 184.3 MB | 169.4 MB | 1/72 |
-| 8.2-cli-bookworm | 8.2 | bookworm | 2026-12-19T08:39:43Z | 161.8 MB | 157.7 MB | 4/101 |
+| latest | 8.6 | trixie | 2026-12-23T04:21:48Z | 190.8 MB | 176.4 MB | 1/86 |
+| 8.6-cli-trixie | 8.6 | trixie | 2026-12-23T04:21:48Z | 190.8 MB | 176.4 MB | 1/86 |
+| 8.6-cli-alpine3.25 | 8.6 | alpine3.25 | 2026-12-23T04:19:40Z | 43.1 MB | 43.2 MB | 0/3 |
+| 8.6-cli-alpine3.24 | 8.6 | alpine3.24 | 2026-12-23T04:23:56Z | 45.5 MB | 45.6 MB | 0/9 |
+| 8.6-cli-bookworm | 8.6 | bookworm | 2026-12-23T04:11:50Z | 170.5 MB | 164.7 MB | 4/115 |
+| 8.5-cli-alpine3.25 | 8.5 | alpine3.25 | 2026-12-23T04:11:51Z | 42.2 MB | 42.2 MB | 0/3 |
+| 8.5-cli-alpine3.24 | 8.5 | alpine3.24 | 2026-12-23T04:14:52Z | 44.5 MB | 44.6 MB | 0/9 |
+| 8.5-cli-trixie | 8.5 | trixie | 2026-12-23T04:12:27Z | 179 MB | 175.1 MB | 1/86 |
+| 8.5-cli-bookworm | 8.5 | bookworm | 2026-12-23T04:10:37Z | 167.5 MB | 163.4 MB | 4/115 |
+| 8.4-cli-alpine3.25 | 8.4 | alpine3.25 | 2026-12-23T04:16:35Z | 41.4 MB | 41.1 MB | 0/3 |
+| 8.4-cli-alpine3.24 | 8.4 | alpine3.24 | 2026-12-23T04:23:23Z | 43.5 MB | 43.5 MB | 0/9 |
+| 8.4-cli-trixie | 8.4 | trixie | 2026-12-23T04:20:29Z | 187.7 MB | 173.2 MB | 1/86 |
+| 8.4-cli-bookworm | 8.4 | bookworm | 2026-12-23T04:20:15Z | 167.2 MB | 161.5 MB | 4/115 |
+| 8.3-cli-alpine3.25 | 8.3 | alpine3.25 | 2026-12-23T04:14:41Z | 38.7 MB | 38.8 MB | 0/3 |
+| 8.3-cli-alpine3.24 | 8.3 | alpine3.24 | 2026-12-23T04:19:30Z | 41.1 MB | 41.2 MB | 0/9 |
+| 8.3-cli-trixie | 8.3 | trixie | 2026-12-23T04:24:16Z | 173.9 MB | 170.1 MB | 1/86 |
+| 8.3-cli-bookworm | 8.3 | bookworm | 2026-12-23T04:10:22Z | 168.8 MB | 158.4 MB | 4/115 |
+| 8.2-cli-alpine3.25 | 8.2 | alpine3.25 | 2026-12-23T04:12:41Z | 38.5 MB | 38.2 MB | 0/3 |
+| 8.2-cli-alpine3.24 | 8.2 | alpine3.24 | 2026-12-23T04:24:56Z | 40.6 MB | 40.7 MB | 0/9 |
+| 8.2-cli-trixie | 8.2 | trixie | 2026-12-23T04:21:49Z | 174.3 MB | 169.4 MB | 1/86 |
+| 8.2-cli-bookworm | 8.2 | bookworm | 2026-12-23T04:11:59Z | 168.2 MB | 157.7 MB | 4/115 |
 ### zts
 | tag | PHP | 发行版 | 构建时间 | 压缩大小 | 拉取大小 | 安全扫描 CRITICAL/HIGH |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.6-zts-alpine3.25 | 8.6 | alpine3.25 | 2026-12-19T08:36:11Z | 49.7 MB | 49.2 MB | 0/3 |
-| 8.6-zts-alpine3.24 | 8.6 | alpine3.24 | 2026-12-18T03:25:39Z | 51.6 MB | 51.6 MB | 0/9 |
-| 8.6-zts-trixie | 8.6 | trixie | 2026-12-19T08:34:17Z | 191.5 MB | 176.5 MB | 1/72 |
-| 8.6-zts-bookworm | 8.6 | bookworm | 2026-12-19T08:30:32Z | 176.9 MB | 164.8 MB | 4/101 |
-| 8.5-zts-alpine3.25 | 8.5 | alpine3.25 | 2026-12-19T08:31:34Z | 47.8 MB | 47.9 MB | 0/3 |
-| 8.5-zts-alpine3.24 | 8.5 | alpine3.24 | 2026-12-18T03:34:48Z | 50.3 MB | 50.3 MB | 0/9 |
-| 8.5-zts-trixie | 8.5 | trixie | 2026-12-19T08:33:48Z | 180.2 MB | 175.2 MB | 1/72 |
-| 8.5-zts-bookworm | 8.5 | bookworm | 2026-12-19T08:42:30Z | 173.9 MB | 163.5 MB | 4/101 |
-| 8.4-zts-alpine3.25 | 8.4 | alpine3.25 | 2026-12-19T08:40:58Z | 45.9 MB | 46 MB | 0/3 |
-| 8.4-zts-alpine3.24 | 8.4 | alpine3.24 | 2026-12-18T03:36:19Z | 48.8 MB | 48.4 MB | 0/9 |
-| 8.4-zts-trixie | 8.4 | trixie | 2026-12-19T08:33:10Z | 187.1 MB | 173.4 MB | 1/72 |
-| 8.4-zts-bookworm | 8.4 | bookworm | 2026-12-19T08:34:08Z | 165.8 MB | 161.6 MB | 4/101 |
-| 8.3-zts-alpine3.25 | 8.3 | alpine3.25 | 2026-12-19T08:34:43Z | 42.7 MB | 42.8 MB | 0/3 |
-| 8.3-zts-alpine3.24 | 8.3 | alpine3.24 | 2026-12-18T03:34:11Z | 45.5 MB | 45.2 MB | 0/9 |
-| 8.3-zts-trixie | 8.3 | trixie | 2026-12-19T08:31:20Z | 184.6 MB | 170.2 MB | 1/72 |
-| 8.3-zts-bookworm | 8.3 | bookworm | 2026-12-19T08:31:58Z | 162.6 MB | 158.5 MB | 4/101 |
-| 8.2-zts-alpine3.25 | 8.2 | alpine3.25 | 2026-12-19T08:38:46Z | 42.1 MB | 42.2 MB | 0/3 |
-| 8.2-zts-alpine3.24 | 8.2 | alpine3.24 | 2026-12-18T03:32:39Z | 44.8 MB | 44.6 MB | 0/9 |
-| 8.2-zts-trixie | 8.2 | trixie | 2026-12-19T08:31:17Z | 183.9 MB | 169.5 MB | 1/72 |
-| 8.2-zts-bookworm | 8.2 | bookworm | 2026-12-19T08:38:21Z | 169.8 MB | 157.8 MB | 4/101 |
+| 8.6-zts-alpine3.25 | 8.6 | alpine3.25 | 2026-12-23T04:13:02Z | 49.2 MB | 49.2 MB | 0/3 |
+| 8.6-zts-alpine3.24 | 8.6 | alpine3.24 | 2026-12-23T04:16:20Z | 52.1 MB | 51.6 MB | 0/9 |
+| 8.6-zts-trixie | 8.6 | trixie | 2026-12-23T04:13:44Z | 182 MB | 176.5 MB | 1/86 |
+| 8.6-zts-bookworm | 8.6 | bookworm | 2026-12-23T04:13:30Z | 168.9 MB | 164.8 MB | 4/115 |
+| 8.5-zts-alpine3.25 | 8.5 | alpine3.25 | 2026-12-23T04:14:23Z | 47.9 MB | 47.9 MB | 0/3 |
+| 8.5-zts-alpine3.24 | 8.5 | alpine3.24 | 2026-12-23T04:23:29Z | 50.3 MB | 50.4 MB | 0/9 |
+| 8.5-zts-trixie | 8.5 | trixie | 2026-12-23T04:12:24Z | 180.8 MB | 175.3 MB | 1/86 |
+| 8.5-zts-bookworm | 8.5 | bookworm | 2026-12-23T04:20:00Z | 169.4 MB | 163.5 MB | 4/115 |
+| 8.4-zts-alpine3.25 | 8.4 | alpine3.25 | 2026-12-23T04:24:15Z | 46 MB | 46 MB | 0/3 |
+| 8.4-zts-alpine3.24 | 8.4 | alpine3.24 | 2026-12-23T04:25:36Z | 48.8 MB | 48.4 MB | 0/9 |
+| 8.4-zts-trixie | 8.4 | trixie | 2026-12-23T04:25:56Z | 186.7 MB | 173.4 MB | 1/86 |
+| 8.4-zts-bookworm | 8.4 | bookworm | 2026-12-23T04:26:10Z | 167.4 MB | 161.6 MB | 4/115 |
+| 8.3-zts-alpine3.25 | 8.3 | alpine3.25 | 2026-12-23T04:21:15Z | 43.2 MB | 42.8 MB | 0/3 |
+| 8.3-zts-alpine3.24 | 8.3 | alpine3.24 | 2026-12-23T04:19:07Z | 45.6 MB | 45.2 MB | 0/9 |
+| 8.3-zts-trixie | 8.3 | trixie | 2026-12-23T04:22:22Z | 185.1 MB | 170.2 MB | 1/86 |
+| 8.3-zts-bookworm | 8.3 | bookworm | 2026-12-23T04:10:35Z | 170.4 MB | 158.5 MB | 4/115 |
+| 8.2-zts-alpine3.25 | 8.2 | alpine3.25 | 2026-12-23T04:13:58Z | 42.1 MB | 42.2 MB | 0/3 |
+| 8.2-zts-alpine3.24 | 8.2 | alpine3.24 | 2026-12-23T04:15:15Z | 44.9 MB | 44.6 MB | 0/9 |
+| 8.2-zts-trixie | 8.2 | trixie | 2026-12-23T04:20:06Z | 183.9 MB | 169.6 MB | 1/86 |
+| 8.2-zts-bookworm | 8.2 | bookworm | 2026-12-23T04:23:49Z | 168.3 MB | 157.8 MB | 4/115 |
 ### swoole
 | tag | PHP | 发行版 | 构建时间 | 压缩大小 | 拉取大小 | 安全扫描 CRITICAL/HIGH |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.5-swoole-alpine3.25 | 8.5 | alpine3.25 | 2026-12-19T14:25:45Z | 45.7 MB | 45.7 MB | 0/3 |
-| 8.5-swoole-alpine3.24 | 8.5 | alpine3.24 | 2026-12-19T14:24:39Z | 48.4 MB | 48.1 MB | 0/9 |
-| 8.5-swoole-trixie | 8.5 | trixie | 2026-12-19T14:22:09Z | 179 MB | 179 MB | 1/72 |
-| 8.5-swoole-bookworm | 8.5 | bookworm | 2026-12-19T14:22:34Z | 167.3 MB | 167.3 MB | 4/101 |
-| 8.4-swoole-alpine3.25 | 8.4 | alpine3.25 | 2026-12-19T14:22:23Z | 44.7 MB | 44.7 MB | 0/3 |
-| 8.4-swoole-alpine3.24 | 8.4 | alpine3.24 | 2026-12-19T14:23:28Z | 47.1 MB | 47.1 MB | 0/9 |
-| 8.4-swoole-trixie | 8.4 | trixie | 2026-12-19T14:22:44Z | 177.3 MB | 177.1 MB | 1/72 |
-| 8.4-swoole-bookworm | 8.4 | bookworm | 2026-12-19T14:27:09Z | 165.5 MB | 165.4 MB | 4/101 |
-| 8.3-swoole-alpine3.25 | 8.3 | alpine3.25 | 2026-12-19T14:26:59Z | 42.5 MB | 42.3 MB | 0/3 |
-| 8.3-swoole-alpine3.24 | 8.3 | alpine3.24 | 2026-12-19T14:26:26Z | 44.9 MB | 44.7 MB | 0/9 |
-| 8.3-swoole-trixie | 8.3 | trixie | 2026-12-19T14:24:53Z | 174.2 MB | 173.9 MB | 1/72 |
-| 8.3-swoole-bookworm | 8.3 | bookworm | 2026-12-19T14:20:28Z | 162.2 MB | 162.2 MB | 4/101 |
-| 8.2-swoole-alpine3.25 | 8.2 | alpine3.25 | 2026-12-19T14:27:36Z | 42 MB | 41.7 MB | 0/3 |
-| 8.2-swoole-alpine3.24 | 8.2 | alpine3.24 | 2026-12-19T14:29:47Z | 44.4 MB | 44.2 MB | 0/9 |
-| 8.2-swoole-trixie | 8.2 | trixie | 2026-12-19T14:29:24Z | 173.5 MB | 173.2 MB | 1/72 |
-| 8.2-swoole-bookworm | 8.2 | bookworm | 2026-12-19T14:28:44Z | 161.9 MB | 161.6 MB | 4/101 |
+| 8.5-swoole-alpine3.25 | 8.5 | alpine3.25 | 2026-12-23T04:31:00Z | 46 MB | 45.8 MB | 0/3 |
+| 8.5-swoole-alpine3.24 | 8.5 | alpine3.24 | 2026-12-23T04:32:13Z | 48.4 MB | 48.2 MB | 0/9 |
+| 8.5-swoole-trixie | 8.5 | trixie | 2026-12-23T04:29:18Z | 179.3 MB | 179 MB | 1/86 |
+| 8.5-swoole-bookworm | 8.5 | bookworm | 2026-12-23T04:29:04Z | 167.4 MB | 167.3 MB | 4/115 |
+| 8.4-swoole-alpine3.25 | 8.4 | alpine3.25 | 2026-12-23T04:30:37Z | 44.9 MB | 44.7 MB | 0/3 |
+| 8.4-swoole-alpine3.24 | 8.4 | alpine3.24 | 2026-12-23T04:28:29Z | 47.3 MB | 47.1 MB | 0/9 |
+| 8.4-swoole-trixie | 8.4 | trixie | 2026-12-23T04:29:04Z | 177.1 MB | 177.1 MB | 1/86 |
+| 8.4-swoole-bookworm | 8.4 | bookworm | 2026-12-23T04:29:17Z | 165.7 MB | 165.5 MB | 4/115 |
+| 8.3-swoole-alpine3.25 | 8.3 | alpine3.25 | 2026-12-23T04:34:47Z | 42.5 MB | 42.3 MB | 0/3 |
+| 8.3-swoole-alpine3.24 | 8.3 | alpine3.24 | 2026-12-23T04:35:38Z | 44.9 MB | 44.7 MB | 0/9 |
+| 8.3-swoole-trixie | 8.3 | trixie | 2026-12-23T04:34:49Z | 174.2 MB | 173.9 MB | 1/86 |
+| 8.3-swoole-bookworm | 8.3 | bookworm | 2026-12-23T04:32:19Z | 162.3 MB | 162.2 MB | 4/115 |
+| 8.2-swoole-alpine3.25 | 8.2 | alpine3.25 | 2026-12-23T04:34:09Z | 41.8 MB | 41.8 MB | 0/3 |
+| 8.2-swoole-alpine3.24 | 8.2 | alpine3.24 | 2026-12-23T04:35:37Z | 44.4 MB | 44.2 MB | 0/9 |
+| 8.2-swoole-trixie | 8.2 | trixie | 2026-12-23T04:31:06Z | 173.5 MB | 173.3 MB | 1/86 |
+| 8.2-swoole-bookworm | 8.2 | bookworm | 2026-12-23T04:35:26Z | 161.9 MB | 161.6 MB | 4/115 |
 ### thread
 | tag | PHP | 发行版 | 构建时间 | 压缩大小 | 拉取大小 | 安全扫描 CRITICAL/HIGH |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.5-thread-alpine3.25 | 8.5 | alpine3.25 | 2026-12-19T14:23:17Z | 51.6 MB | 51.6 MB | 0/3 |
-| 8.5-thread-alpine3.24 | 8.5 | alpine3.24 | 2026-12-19T14:20:07Z | 54.2 MB | 54 MB | 0/9 |
-| 8.5-thread-trixie | 8.5 | trixie | 2026-12-19T14:20:36Z | 179.5 MB | 179.2 MB | 1/72 |
-| 8.5-thread-bookworm | 8.5 | bookworm | 2026-12-19T14:20:44Z | 167.8 MB | 167.5 MB | 4/101 |
-| 8.4-thread-alpine3.25 | 8.4 | alpine3.25 | 2026-12-19T14:20:17Z | 49.9 MB | 49.7 MB | 0/3 |
-| 8.4-thread-alpine3.24 | 8.4 | alpine3.24 | 2026-12-19T14:23:27Z | 52.2 MB | 52 MB | 0/9 |
-| 8.4-thread-trixie | 8.4 | trixie | 2026-12-19T14:20:47Z | 177.6 MB | 177.3 MB | 1/72 |
-| 8.4-thread-bookworm | 8.4 | bookworm | 2026-12-19T14:25:46Z | 165.9 MB | 165.6 MB | 4/101 |
-| 8.3-thread-alpine3.25 | 8.3 | alpine3.25 | 2026-12-19T14:27:13Z | 46.7 MB | 46.4 MB | 0/3 |
-| 8.3-thread-alpine3.24 | 8.3 | alpine3.24 | 2026-12-19T14:28:19Z | 49 MB | 48.8 MB | 0/9 |
-| 8.3-thread-trixie | 8.3 | trixie | 2026-12-19T14:22:17Z | 174.4 MB | 174.1 MB | 1/72 |
-| 8.3-thread-bookworm | 8.3 | bookworm | 2026-12-19T14:25:40Z | 162.7 MB | 162.5 MB | 4/101 |
-| 8.2-thread-alpine3.25 | 8.2 | alpine3.25 | 2026-12-19T14:27:53Z | 46 MB | 45.8 MB | 0/3 |
-| 8.2-thread-alpine3.24 | 8.2 | alpine3.24 | 2026-12-19T14:29:38Z | 48.2 MB | 48.2 MB | 0/9 |
-| 8.2-thread-trixie | 8.2 | trixie | 2026-12-19T14:28:53Z | 173.5 MB | 173.5 MB | 1/72 |
-| 8.2-thread-bookworm | 8.2 | bookworm | 2026-12-19T14:28:22Z | 162.1 MB | 161.8 MB | 4/101 |
+| 8.5-thread-alpine3.25 | 8.5 | alpine3.25 | 2026-12-23T04:29:38Z | 51.9 MB | 51.6 MB | 0/3 |
+| 8.5-thread-alpine3.24 | 8.5 | alpine3.24 | 2026-12-23T04:30:55Z | 54.1 MB | 54 MB | 0/9 |
+| 8.5-thread-trixie | 8.5 | trixie | 2026-12-23T04:34:38Z | 179.5 MB | 179.2 MB | 1/86 |
+| 8.5-thread-bookworm | 8.5 | bookworm | 2026-12-23T04:31:47Z | 167.8 MB | 167.6 MB | 4/115 |
+| 8.4-thread-alpine3.25 | 8.4 | alpine3.25 | 2026-12-23T04:29:11Z | 49.9 MB | 49.7 MB | 0/3 |
+| 8.4-thread-alpine3.24 | 8.4 | alpine3.24 | 2026-12-23T04:34:46Z | 52.3 MB | 52.1 MB | 0/9 |
+| 8.4-thread-trixie | 8.4 | trixie | 2026-12-23T04:33:18Z | 177.6 MB | 177.3 MB | 1/86 |
+| 8.4-thread-bookworm | 8.4 | bookworm | 2026-12-23T04:28:41Z | 165.9 MB | 165.6 MB | 4/115 |
+| 8.3-thread-alpine3.25 | 8.3 | alpine3.25 | 2026-12-23T04:34:31Z | 46.7 MB | 46.5 MB | 0/3 |
+| 8.3-thread-alpine3.24 | 8.3 | alpine3.24 | 2026-12-23T04:31:34Z | 49.1 MB | 48.8 MB | 0/9 |
+| 8.3-thread-trixie | 8.3 | trixie | 2026-12-23T04:34:24Z | 174.1 MB | 174.1 MB | 1/86 |
+| 8.3-thread-bookworm | 8.3 | bookworm | 2026-12-23T04:33:45Z | 162.7 MB | 162.5 MB | 4/115 |
+| 8.2-thread-alpine3.25 | 8.2 | alpine3.25 | 2026-12-23T04:33:27Z | 46.1 MB | 45.8 MB | 0/3 |
+| 8.2-thread-alpine3.24 | 8.2 | alpine3.24 | 2026-12-23T04:36:16Z | 48.3 MB | 48.2 MB | 0/9 |
+| 8.2-thread-trixie | 8.2 | trixie | 2026-12-23T04:34:40Z | 173.5 MB | 173.5 MB | 1/86 |
+| 8.2-thread-bookworm | 8.2 | bookworm | 2026-12-23T04:31:37Z | 162.1 MB | 161.8 MB | 4/115 |
 ### swow
 | tag | PHP | 发行版 | 构建时间 | 压缩大小 | 拉取大小 | 安全扫描 CRITICAL/HIGH |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.6-swow-alpine3.25 | 8.6 | alpine3.25 | 2026-12-19T14:22:06Z | 45.9 MB | 45.8 MB | 0/3 |
-| 8.6-swow-alpine3.24 | 8.6 | alpine3.24 | 2026-12-19T14:19:54Z | 48.3 MB | 48.2 MB | 0/9 |
-| 8.6-swow-trixie | 8.6 | trixie | 2026-12-19T14:20:09Z | 179.1 MB | 179.1 MB | 1/72 |
-| 8.6-swow-bookworm | 8.6 | bookworm | 2026-12-19T14:19:37Z | 167.6 MB | 167.4 MB | 4/101 |
-| 8.5-swow-alpine3.25 | 8.5 | alpine3.25 | 2026-12-19T14:22:56Z | 44.9 MB | 44.8 MB | 0/3 |
-| 8.5-swow-alpine3.24 | 8.5 | alpine3.24 | 2026-12-19T14:25:18Z | 47.3 MB | 47.2 MB | 0/9 |
-| 8.5-swow-trixie | 8.5 | trixie | 2026-12-19T14:19:49Z | 178 MB | 177.8 MB | 1/72 |
-| 8.5-swow-bookworm | 8.5 | bookworm | 2026-12-19T14:19:40Z | 166.3 MB | 166.1 MB | 4/101 |
-| 8.4-swow-alpine3.25 | 8.4 | alpine3.25 | 2026-12-19T14:19:56Z | 43.8 MB | 43.7 MB | 0/3 |
-| 8.4-swow-alpine3.24 | 8.4 | alpine3.24 | 2026-12-19T14:25:59Z | 46.1 MB | 46.1 MB | 0/9 |
-| 8.4-swow-trixie | 8.4 | trixie | 2026-12-19T14:21:58Z | 175.9 MB | 175.9 MB | 1/72 |
-| 8.4-swow-bookworm | 8.4 | bookworm | 2026-12-19T14:24:04Z | 164.4 MB | 164.2 MB | 4/101 |
-| 8.3-swow-alpine3.25 | 8.3 | alpine3.25 | 2026-12-19T14:23:38Z | 41.5 MB | 41.3 MB | 0/3 |
-| 8.3-swow-alpine3.24 | 8.3 | alpine3.24 | 2026-12-19T14:24:18Z | 43.8 MB | 43.7 MB | 0/9 |
-| 8.3-swow-trixie | 8.3 | trixie | 2026-12-19T14:24:34Z | 172.9 MB | 172.7 MB | 1/72 |
-| 8.3-swow-bookworm | 8.3 | bookworm | 2026-12-19T14:25:11Z | 161 MB | 161 MB | 4/101 |
-| 8.2-swow-alpine3.25 | 8.2 | alpine3.25 | 2026-12-19T14:27:36Z | 40.8 MB | 40.8 MB | 0/3 |
-| 8.2-swow-alpine3.24 | 8.2 | alpine3.24 | 2026-12-19T14:28:49Z | 43.2 MB | 43.2 MB | 0/9 |
-| 8.2-swow-trixie | 8.2 | trixie | 2026-12-19T14:26:52Z | 172.2 MB | 172.1 MB | 1/72 |
-| 8.2-swow-bookworm | 8.2 | bookworm | 2026-12-19T14:27:55Z | 160.4 MB | 160.4 MB | 4/101 |
+| 8.6-swow-alpine3.25 | 8.6 | alpine3.25 | 2026-12-23T04:28:20Z | 45.8 MB | 45.8 MB | 0/3 |
+| 8.6-swow-alpine3.24 | 8.6 | alpine3.24 | 2026-12-23T04:30:19Z | 48.2 MB | 48.2 MB | 0/9 |
+| 8.6-swow-trixie | 8.6 | trixie | 2026-12-23T04:28:42Z | 179.3 MB | 179.1 MB | 1/86 |
+| 8.6-swow-bookworm | 8.6 | bookworm | 2026-12-23T04:27:56Z | 167.6 MB | 167.4 MB | 4/115 |
+| 8.5-swow-alpine3.25 | 8.5 | alpine3.25 | 2026-12-23T04:28:19Z | 44.9 MB | 44.8 MB | 0/3 |
+| 8.5-swow-alpine3.24 | 8.5 | alpine3.24 | 2026-12-23T04:29:40Z | 47.3 MB | 47.2 MB | 0/9 |
+| 8.5-swow-trixie | 8.5 | trixie | 2026-12-23T04:30:33Z | 177.8 MB | 177.8 MB | 1/86 |
+| 8.5-swow-bookworm | 8.5 | bookworm | 2026-12-23T04:28:05Z | 166.3 MB | 166.1 MB | 4/115 |
+| 8.4-swow-alpine3.25 | 8.4 | alpine3.25 | 2026-12-23T04:28:29Z | 43.9 MB | 43.7 MB | 0/3 |
+| 8.4-swow-alpine3.24 | 8.4 | alpine3.24 | 2026-12-23T04:27:52Z | 46.2 MB | 46.1 MB | 0/9 |
+| 8.4-swow-trixie | 8.4 | trixie | 2026-12-23T04:28:12Z | 176.1 MB | 175.9 MB | 1/86 |
+| 8.4-swow-bookworm | 8.4 | bookworm | 2026-12-23T04:28:12Z | 164.4 MB | 164.2 MB | 4/115 |
+| 8.3-swow-alpine3.25 | 8.3 | alpine3.25 | 2026-12-23T04:32:37Z | 41.5 MB | 41.4 MB | 0/3 |
+| 8.3-swow-alpine3.24 | 8.3 | alpine3.24 | 2026-12-23T04:32:55Z | 43.9 MB | 43.7 MB | 0/9 |
+| 8.3-swow-trixie | 8.3 | trixie | 2026-12-23T04:31:58Z | 172.7 MB | 172.7 MB | 1/86 |
+| 8.3-swow-bookworm | 8.3 | bookworm | 2026-12-23T04:30:47Z | 161.2 MB | 161 MB | 4/115 |
+| 8.2-swow-alpine3.25 | 8.2 | alpine3.25 | 2026-12-23T04:31:04Z | 40.8 MB | 40.8 MB | 0/3 |
+| 8.2-swow-alpine3.24 | 8.2 | alpine3.24 | 2026-12-23T04:35:11Z | 43.4 MB | 43.2 MB | 0/9 |
+| 8.2-swow-trixie | 8.2 | trixie | 2026-12-23T04:34:23Z | 172.2 MB | 172.1 MB | 1/86 |
+| 8.2-swow-bookworm | 8.2 | bookworm | 2026-12-23T04:29:58Z | 160.4 MB | 160.4 MB | 4/115 |
 <!-- TAG-MATRIX-END -->
 
 ## 镜像标签规则

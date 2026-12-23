@@ -189,6 +189,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -284,6 +304,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -359,6 +389,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -434,6 +474,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -505,6 +555,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -565,6 +625,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -725,6 +795,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -745,7 +835,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -755,7 +865,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -856,6 +986,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -1211,6 +1351,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -1306,6 +1466,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -1381,6 +1551,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -1456,6 +1636,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -1527,6 +1717,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -1587,6 +1787,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -1862,6 +2072,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -1957,6 +2187,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -2032,6 +2272,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -2107,6 +2357,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -2178,6 +2438,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -2238,6 +2508,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -2398,6 +2678,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -2418,7 +2718,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -2428,7 +2748,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -2529,6 +2869,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -2769,6 +3119,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -2789,7 +3159,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -2799,7 +3189,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -2900,6 +3310,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -3255,6 +3675,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -3350,6 +3790,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -3425,6 +3875,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -3500,6 +3960,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -3571,6 +4041,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -3631,6 +4111,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -4813,6 +5303,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -4833,7 +5343,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -4843,7 +5373,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -4944,6 +5494,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -5299,6 +5859,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -5394,6 +5974,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -5469,6 +6059,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -5544,6 +6144,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -5615,6 +6225,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -5675,6 +6295,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -5835,6 +6465,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -5855,7 +6505,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -5865,7 +6535,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -5966,6 +6656,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -6321,6 +7021,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -6416,6 +7136,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -6491,6 +7221,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -6566,6 +7306,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -6637,6 +7387,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -6697,6 +7457,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -6857,6 +7627,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -6877,7 +7667,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -6887,7 +7697,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -6988,6 +7818,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -7343,6 +8183,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -7438,6 +8298,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -7513,6 +8383,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -7588,6 +8468,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -7659,6 +8549,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -7719,6 +8619,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -7879,6 +8789,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -7899,7 +8829,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -7909,7 +8859,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -8010,6 +8980,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -8365,6 +9345,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -8460,6 +9460,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -8535,6 +9545,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -8610,6 +9630,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -8681,6 +9711,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -8741,6 +9781,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -9016,6 +10066,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -9111,6 +10181,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -9186,6 +10266,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -9261,6 +10351,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -9332,6 +10432,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -9392,6 +10502,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -9552,6 +10672,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -9572,7 +10712,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -9582,7 +10742,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -9683,6 +10863,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -9923,6 +11113,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -9943,7 +11153,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -9953,7 +11183,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -10054,6 +11304,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -10409,6 +11669,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -10504,6 +11784,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -10579,6 +11869,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -10654,6 +11954,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -10725,6 +12035,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -10785,6 +12105,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -11967,6 +13297,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -11987,7 +13337,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -11997,7 +13367,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -12098,6 +13488,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -12453,6 +13853,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -12548,6 +13968,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -12623,6 +14053,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -12698,6 +14138,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -12769,6 +14219,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -12829,6 +14289,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -12989,6 +14459,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -13009,7 +14499,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -13019,7 +14529,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -13120,6 +14650,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -13475,6 +15015,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -13570,6 +15130,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -13645,6 +15215,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -13720,6 +15300,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -13791,6 +15381,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -13851,6 +15451,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -14011,6 +15621,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -14031,7 +15661,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -14041,7 +15691,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -14142,6 +15812,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -14497,6 +16177,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -14592,6 +16292,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -14667,6 +16377,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -14742,6 +16462,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -14813,6 +16543,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -14873,6 +16613,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -15033,6 +16783,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -15053,7 +16823,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -15063,7 +16853,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -15164,6 +16974,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -15519,6 +17339,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -15614,6 +17454,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -15689,6 +17539,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -15764,6 +17624,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -15835,6 +17705,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -15895,6 +17775,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -16170,6 +18060,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -16265,6 +18175,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -16340,6 +18260,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -16415,6 +18345,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -16486,6 +18426,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -16546,6 +18496,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -16706,6 +18666,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -16726,7 +18706,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -16736,7 +18736,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -16837,6 +18857,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -17077,6 +19107,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -17097,7 +19147,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -17107,7 +19177,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -17208,6 +19298,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -17563,6 +19663,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -17658,6 +19778,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -17733,6 +19863,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -17808,6 +19948,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -17879,6 +20029,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -17939,6 +20099,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -19121,6 +21291,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -19141,7 +21331,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -19151,7 +21361,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -19252,6 +21482,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -19607,6 +21847,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -19702,6 +21962,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -19777,6 +22047,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -19852,6 +22132,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -19923,6 +22213,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -19983,6 +22283,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -20143,6 +22453,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -20163,7 +22493,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -20173,7 +22523,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -20274,6 +22644,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -20629,6 +23009,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -20724,6 +23124,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -20799,6 +23209,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -20874,6 +23294,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -20945,6 +23375,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -21005,6 +23445,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -21165,6 +23615,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -21185,7 +23655,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -21195,7 +23685,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -21296,6 +23806,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -21651,6 +24171,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -21746,6 +24286,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -21821,6 +24371,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -21896,6 +24456,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -21967,6 +24537,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -22027,6 +24607,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -22187,6 +24777,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -22207,7 +24817,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -22217,7 +24847,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -22318,6 +24968,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -22673,6 +25333,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -22768,6 +25448,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -22843,6 +25533,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -22918,6 +25618,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -22989,6 +25699,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -23049,6 +25769,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -23324,6 +26054,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -23419,6 +26169,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -23494,6 +26254,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -23569,6 +26339,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -23640,6 +26420,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -23700,6 +26490,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -23860,6 +26660,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -23880,7 +26700,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -23890,7 +26730,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -23991,6 +26851,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -24231,6 +27101,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -24251,7 +27141,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -24261,7 +27171,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -24362,6 +27292,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -24717,6 +27657,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -24812,6 +27772,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -24887,6 +27857,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -24962,6 +27942,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -25033,6 +28023,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -25093,6 +28093,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -26275,6 +29285,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -26295,7 +29325,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -26305,7 +29355,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -26406,6 +29476,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -26761,6 +29841,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -26856,6 +29956,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -26931,6 +30041,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -27006,6 +30126,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -27077,6 +30207,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -27137,6 +30277,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -27297,6 +30447,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -27317,7 +30487,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -27327,7 +30517,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -27428,6 +30638,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -27783,6 +31003,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -27878,6 +31118,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -27953,6 +31203,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -28028,6 +31288,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -28099,6 +31369,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -28159,6 +31439,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -28319,6 +31609,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -28339,7 +31649,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -28349,7 +31679,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -28450,6 +31800,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -28805,6 +32165,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -28900,6 +32280,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -28975,6 +32365,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -29050,6 +32450,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -29121,6 +32531,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -29181,6 +32601,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -29341,6 +32771,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -29361,7 +32811,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -29371,7 +32841,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -29472,6 +32962,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -32297,6 +35797,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -32392,6 +35912,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -32467,6 +35997,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -32542,6 +36082,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -32613,6 +36163,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -32673,6 +36233,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -33805,6 +37375,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -33825,7 +37415,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -33835,7 +37445,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -33936,6 +37566,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -34291,6 +37931,26 @@
         "version": "2.3.1-3"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.36-9+deb12u15"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.36-9+deb12u15"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4",
         "version": "7.88.1-10+deb12u15"
@@ -34386,6 +38046,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libgssapi-krb5-2",
         "version": "1.20.1-2+deb12u5"
@@ -34461,6 +38131,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libk5crypto3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libk5crypto3",
         "version": "1.20.1-2+deb12u5"
@@ -34536,6 +38216,16 @@
         "version": "1.20.1-2+deb12u5"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
         "id": "CVE-2026-71199",
         "package": "libkrb5-3",
         "version": "1.20.1-2+deb12u5"
@@ -34607,6 +38297,16 @@
       },
       {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.20.1-2+deb12u5"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.20.1-2+deb12u5"
       },
@@ -34667,6 +38367,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -34827,6 +38537,26 @@
         "version": "2.41.5-0+deb13u1"
       },
       {
+        "id": "CVE-2026-146838",
+        "package": "libc-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc-dev-bin",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6",
+        "version": "2.41-12+deb13u6"
+      },
+      {
+        "id": "CVE-2026-146838",
+        "package": "libc6-dev",
+        "version": "2.41-12+deb13u6"
+      },
+      {
         "id": "CVE-2026-12064",
         "package": "libcurl4t64",
         "version": "8.14.1-2+deb13u7"
@@ -34847,7 +38577,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libgssapi-krb5-2",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libk5crypto3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libk5crypto3",
         "version": "1.21.3-5+deb13u2"
       },
@@ -34857,7 +38607,27 @@
         "version": "1.21.3-5+deb13u2"
       },
       {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
+        "package": "libkrb5-3",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
         "id": "CVE-2026-137717",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144713",
+        "package": "libkrb5support0",
+        "version": "1.21.3-5+deb13u2"
+      },
+      {
+        "id": "CVE-2026-144715",
         "package": "libkrb5support0",
         "version": "1.21.3-5+deb13u2"
       },
@@ -34958,6 +38728,16 @@
       },
       {
         "id": "CVE-2026-119586",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154739",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-154740",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
