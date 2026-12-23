@@ -12,7 +12,7 @@ LABEL cn.era-cloud.layer="base" \
       cn.era-cloud.ext.msgpack="v3.0.1" \
       cn.era-cloud.ext.igbinary="3.2.17RC1" \
       cn.era-cloud.ext.ext-ds="v2.0.0" \
-      cn.era-cloud.ext.phpredis="6.3.0"
+      cn.era-cloud.ext.phpredis="6.4.0"
 
 # dependencies required for running "phpize"
 # these get automatically installed and removed by "docker-php-ext-*" (unless they're already installed)

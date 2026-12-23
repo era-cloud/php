@@ -12,7 +12,7 @@ LABEL cn.era-cloud.layer="base" \
       cn.era-cloud.ext.msgpack="v3.0.1" \
       cn.era-cloud.ext.igbinary="3.2.17RC1" \
       cn.era-cloud.ext.ext-ds="v2.0.0" \
-      cn.era-cloud.ext.phpredis="6.3.0"
+      cn.era-cloud.ext.phpredis="6.4.0"
 
 # prevent Debian's PHP packages from being installed
 # https://github.com/docker-library/php/pull/542

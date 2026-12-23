@@ -12,7 +12,7 @@ LABEL cn.era-cloud.layer="base" \
       cn.era-cloud.ext.msgpack="v3.0.1" \
       cn.era-cloud.ext.igbinary="3.2.17RC1" \
       cn.era-cloud.ext.ext-ds="v2.0.0" \
-      cn.era-cloud.ext.phpredis="6.3.0"
+      cn.era-cloud.ext.phpredis="6.4.0"
 
 # prevent Debian's PHP packages from being installed
 # https://github.com/docker-library/php/pull/542
@@ -260,7 +260,7 @@ RUN set -eux; \
 	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'msgpack/msgpack-php:dev-master#e0a661605ac03459909f66802bc83a3ba16cc9da'; \
 	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'igbinary/igbinary:dev-master#edda7101adf583df047d028a154abf3bf04ced61'; \
 	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'php-ds/ext-ds:dev-master#132ca69b19c80fba8a447f87d656c27596f43cec'; \
-	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'phpredis/phpredis:dev-develop#df4fab2de7fc327c54c94a13af2b9542e4fbd720' \
+	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'phpredis/phpredis:dev-develop#94d9f04ef060da8c19d62b9566ac8d62ff7f5a83' \
 		--enable-redis \
 		--enable-redis-igbinary \
 		--enable-redis-lz4 \

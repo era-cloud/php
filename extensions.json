@@ -29,8 +29,8 @@
       "version": "6.4.0RC3"
     },
     "stable": {
-      "ref": "dev-develop#df4fab2de7fc327c54c94a13af2b9542e4fbd720",
-      "version": "6.3.0"
+      "ref": "dev-develop#94d9f04ef060da8c19d62b9566ac8d62ff7f5a83",
+      "version": "6.4.0"
     }
   },
   "swoole/swoole": {
