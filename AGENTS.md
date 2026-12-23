@@ -119,7 +119,8 @@
 - `.github/workflows/cleanup-old-tags.yml`：每月 1 日 06:00 UTC 跑一次（dry-run），手动 dispatch 时把 `dry_run` 设为 `false` 才真正删除。
 - 只清「完整版本 tag」（`8.5.9-*`、`8.6.0RC5-*` 等）；只要该 package version 上还挂着任何当前版本或别名 tag 就跳过；别名（`8`/`latest`/`8.5-cli`…）永不删除。
 - 仅覆盖 GHCR；ACR 需要控制台或 aliyun CLI 清理。
-- `swow-rc` 同源暂停后的清理用 `.github/workflows/cleanup-swow-rc.yml`（仅 GHCR；默认 dry-run，已验证 GHCR 48 个 package version / 139 tags → 0）。ACR 上的 163 个 swow-rc 历史 tag 因 ACR_TOKEN 换出的 token 只有 pull/push（DELETE 返回 401 Action delete）暂保留，需在控制台手动清理。
+- `swow-rc` 同源暂停后的清理用 `.github/workflows/cleanup-swow-rc.yml`（仅 GHCR；默认 dry-run，已验证 GHCR 48 个 package version / 139 tags → 0）。
+- ACR 上的 163 个 swow-rc 历史 tag 因 ACR_TOKEN 换出的 token 只有 pull/push（DELETE 返回 401 Action delete）未能清理；2026-12-23 用户决定**作为已知历史遗留关闭 issue #11、不再跟踪**（不影响 GHCR 与文档站）。如后续具备 `cr:DeleteRepoTag` 权限，可在 ACR 控制台按 `swow-(2(\.0)?-)?rc($|-)` 手动清理。
 
 ### 全量重建是高成本操作
 
