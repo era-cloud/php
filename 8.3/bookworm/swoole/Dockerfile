@@ -16,7 +16,7 @@ FROM ghcr.io/era-cloud/php:8.3-cli-bookworm
 # 只写本变体实际安装的扩展版本，避免其他扩展版本变化导致无关变体重建
 LABEL cn.era-cloud.layer="extension" \
       cn.era-cloud.base="ghcr.io/era-cloud/php:8.3-cli-bookworm" \
-      cn.era-cloud.ext.swoole="v6.3.2"
+      cn.era-cloud.ext.swoole="v6.3.3"
 
 # swoole module（PHP 与 EXTRA_EXT 已由 base 层提供，这里只准备 swoole 的编译依赖）
 ENV EXT_BUILD_LIBS \
@@ -40,7 +40,7 @@ RUN set -ex; \
 	# swoole 6.2.2 fails to compile on newer g++ (GCC 15) without -fpermissive:
 	# "converting to 'bool' from 'std::nullptr_t' requires direct-initialization"
 	export CXXFLAGS="$CXXFLAGS -fpermissive"; \
-	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'swoole/swoole:dev-master#864072a0e8fa8d703a1bbd23a1f05402bf433229' \
+	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'swoole/swoole:dev-master#8c4f6ce25a7c853f6f2e6a4b97b5baff56f127bd' \
 		--enable-swoole-curl \
 		--enable-cares \
 		--enable-brotli \

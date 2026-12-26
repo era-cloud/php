@@ -39,8 +39,8 @@
       "version": "v6.3.0-rc2"
     },
     "stable": {
-      "ref": "dev-master#864072a0e8fa8d703a1bbd23a1f05402bf433229",
-      "version": "v6.3.2"
+      "ref": "dev-master#8c4f6ce25a7c853f6f2e6a4b97b5baff56f127bd",
+      "version": "v6.3.3"
     }
   },
   "swow/swow-extension": {
