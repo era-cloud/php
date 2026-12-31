@@ -9,7 +9,7 @@ FROM alpine:3.24
 # 扩展版本（由 extensions.json 固定，便于 docker inspect 追溯）
 # 注意：swoole / swow 的版本 label 在扩展层（Dockerfile-ext.template）里
 LABEL cn.era-cloud.layer="base" \
-      cn.era-cloud.ext.msgpack="v3.0.1" \
+      cn.era-cloud.ext.msgpack="v3.0.2" \
       cn.era-cloud.ext.igbinary="3.2.17RC1" \
       cn.era-cloud.ext.ext-ds="v2.0.0" \
       cn.era-cloud.ext.phpredis="6.4.0"
@@ -258,7 +258,7 @@ RUN set -eux; \
 	curl -fL --output /usr/local/bin/pie 'https://github.com/php/pie/releases/latest/download/pie.phar'; \
 	chmod +x /usr/local/bin/pie; \
 	\
-	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'msgpack/msgpack-php:dev-master#e0a661605ac03459909f66802bc83a3ba16cc9da'; \
+	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'msgpack/msgpack-php:dev-master#ff0bd06ae3c796ec7845acf5077453712acccfac'; \
 	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'igbinary/igbinary:dev-master#edda7101adf583df047d028a154abf3bf04ced61'; \
 	pie install --no-cache --no-build-tools-check --no-system-dependencies-check --skip-enable-extension 'php-ds/ext-ds:dev-master#132ca69b19c80fba8a447f87d656c27596f43cec'; \
 	pie install --no-cache --no-build-tools-check --no-system-dependencies-check 'phpredis/phpredis:dev-develop#94d9f04ef060da8c19d62b9566ac8d62ff7f5a83' \

@@ -9,7 +9,7 @@ FROM debian:trixie-slim
 # 扩展版本（由 extensions.json 固定，便于 docker inspect 追溯）
 # 注意：swoole / swow 的版本 label 在扩展层（Dockerfile-ext.template）里
 LABEL cn.era-cloud.layer="base" \
-      cn.era-cloud.ext.msgpack="v3.0.1" \
+      cn.era-cloud.ext.msgpack="v3.0.2" \
       cn.era-cloud.ext.igbinary="3.2.17RC1" \
       cn.era-cloud.ext.ext-ds="v2.0.0" \
       cn.era-cloud.ext.phpredis="6.4.0"

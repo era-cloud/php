@@ -12,8 +12,8 @@
   "msgpack/msgpack-php": {
     "rc": null,
     "stable": {
-      "ref": "dev-master#e0a661605ac03459909f66802bc83a3ba16cc9da",
-      "version": "v3.0.1"
+      "ref": "dev-master#ff0bd06ae3c796ec7845acf5077453712acccfac",
+      "version": "v3.0.2"
     }
   },
   "php-ds/ext-ds": {
