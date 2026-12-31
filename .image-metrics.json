@@ -4,24 +4,24 @@
     "version": "8.2",
     "variant": "cli",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:21:49Z",
-    "size": 182793272,
+    "built_at": "2026-12-31T04:46:30Z",
+    "size": 183255656,
     "critical": 1,
-    "high": 86,
-    "pull_size": 177671059,
-    "size_uncompressed": 549704704
+    "high": 87,
+    "pull_size": 177650620,
+    "size_uncompressed": 549710336
   },
   {
     "tag": "8.2-zts-trixie",
     "version": "8.2",
     "variant": "zts",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:20:06Z",
-    "size": 192847873,
+    "built_at": "2026-12-31T04:44:55Z",
+    "size": 193335715,
     "critical": 1,
-    "high": 86,
-    "pull_size": 177787076,
-    "size_uncompressed": 549907968
+    "high": 87,
+    "pull_size": 177765155,
+    "size_uncompressed": 549908992
   },
   {
     "tag": "8.2-swoole-trixie",
@@ -76,24 +76,24 @@
     "version": "8.2",
     "variant": "cli",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:11:59Z",
-    "size": 176376918,
+    "built_at": "2026-12-31T04:39:45Z",
+    "size": 176342014,
     "critical": 4,
-    "high": 115,
-    "pull_size": 165409326,
-    "size_uncompressed": 513177088
+    "high": 116,
+    "pull_size": 165411509,
+    "size_uncompressed": 513177600
   },
   {
     "tag": "8.2-zts-bookworm",
     "version": "8.2",
     "variant": "zts",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:23:49Z",
-    "size": 176440763,
+    "built_at": "2026-12-31T04:30:17Z",
+    "size": 178092741,
     "critical": 4,
-    "high": 115,
-    "pull_size": 165511379,
-    "size_uncompressed": 513388032
+    "high": 116,
+    "pull_size": 165513655,
+    "size_uncompressed": 513388544
   },
   {
     "tag": "8.2-swoole-bookworm",
@@ -148,24 +148,24 @@
     "version": "8.2",
     "variant": "cli",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:12:41Z",
-    "size": 40367950,
-    "pull_size": 40107169,
+    "built_at": "2026-12-31T04:38:58Z",
+    "size": 40715150,
+    "pull_size": 40503767,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 93640192
+    "size_uncompressed": 93640704
   },
   {
     "tag": "8.2-zts-alpine3.25",
     "version": "8.2",
     "variant": "zts",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:13:58Z",
-    "size": 44179252,
-    "pull_size": 44271399,
+    "built_at": "2026-12-31T04:48:31Z",
+    "size": 44627195,
+    "pull_size": 44655481,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 109916672
+    "size_uncompressed": 109917184
   },
   {
     "tag": "8.2-swoole-alpine3.25",
@@ -216,24 +216,24 @@
     "version": "8.2",
     "variant": "cli",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:24:56Z",
-    "size": 42575724,
+    "built_at": "2026-12-31T04:39:21Z",
+    "size": 42893683,
     "critical": 0,
     "high": 9,
-    "pull_size": 42637311,
-    "size_uncompressed": 93572096
+    "pull_size": 42985959,
+    "size_uncompressed": 93572608
   },
   {
     "tag": "8.2-zts-alpine3.24",
     "version": "8.2",
     "variant": "zts",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:15:15Z",
-    "size": 47029000,
+    "built_at": "2026-12-31T04:46:27Z",
+    "size": 47179857,
     "critical": 0,
     "high": 9,
-    "pull_size": 46772643,
-    "size_uncompressed": 109848576
+    "pull_size": 47195979,
+    "size_uncompressed": 109849088
   },
   {
     "tag": "8.2-swoole-alpine3.24",
@@ -288,24 +288,24 @@
     "version": "8.3",
     "variant": "cli",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:24:16Z",
-    "size": 182362170,
+    "built_at": "2026-12-31T04:41:26Z",
+    "size": 182337933,
     "critical": 1,
-    "high": 86,
-    "pull_size": 178348060,
-    "size_uncompressed": 553499648
+    "high": 87,
+    "pull_size": 178324821,
+    "size_uncompressed": 553505280
   },
   {
     "tag": "8.3-zts-trixie",
     "version": "8.3",
     "variant": "zts",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:22:22Z",
-    "size": 194078311,
+    "built_at": "2026-12-31T04:30:35Z",
+    "size": 183555570,
     "critical": 1,
-    "high": 86,
-    "pull_size": 178455200,
-    "size_uncompressed": 553690112
+    "high": 87,
+    "pull_size": 178433237,
+    "size_uncompressed": 553691136
   },
   {
     "tag": "8.3-swoole-trixie",
@@ -360,24 +360,24 @@
     "version": "8.3",
     "variant": "cli",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:10:22Z",
-    "size": 177013990,
+    "built_at": "2026-12-31T04:30:22Z",
+    "size": 172035366,
     "critical": 4,
-    "high": 115,
-    "pull_size": 166044996,
-    "size_uncompressed": 516967936
+    "high": 116,
+    "pull_size": 166044760,
+    "size_uncompressed": 516968448
   },
   {
     "tag": "8.3-zts-bookworm",
     "version": "8.3",
     "variant": "zts",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:10:35Z",
-    "size": 178718418,
+    "built_at": "2026-12-31T04:46:17Z",
+    "size": 170533728,
     "critical": 4,
-    "high": 115,
-    "pull_size": 166207085,
-    "size_uncompressed": 517178880
+    "high": 116,
+    "pull_size": 166209407,
+    "size_uncompressed": 517179392
   },
   {
     "tag": "8.3-swoole-bookworm",
@@ -432,24 +432,24 @@
     "version": "8.3",
     "variant": "cli",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:14:41Z",
-    "size": 40600812,
-    "pull_size": 40678604,
+    "built_at": "2026-12-31T04:45:13Z",
+    "size": 40987313,
+    "pull_size": 41077198,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 96340992
+    "size_uncompressed": 96341504
   },
   {
     "tag": "8.3-zts-alpine3.25",
     "version": "8.3",
     "variant": "zts",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:21:15Z",
-    "size": 45312257,
-    "pull_size": 44920587,
+    "built_at": "2026-12-31T04:39:41Z",
+    "size": 45245802,
+    "pull_size": 45319758,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 113689600
+    "size_uncompressed": 113690112
   },
   {
     "tag": "8.3-swoole-alpine3.25",
@@ -500,24 +500,24 @@
     "version": "8.3",
     "variant": "cli",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:19:30Z",
-    "size": 43131607,
+    "built_at": "2026-12-31T04:43:59Z",
+    "size": 43547172,
     "critical": 0,
     "high": 9,
-    "pull_size": 43155843,
-    "size_uncompressed": 96272896
+    "pull_size": 43553539,
+    "size_uncompressed": 96273408
   },
   {
     "tag": "8.3-zts-alpine3.24",
     "version": "8.3",
     "variant": "zts",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:19:07Z",
-    "size": 47802957,
+    "built_at": "2026-12-31T04:35:02Z",
+    "size": 48233614,
     "critical": 0,
     "high": 9,
-    "pull_size": 47400702,
-    "size_uncompressed": 113621504
+    "pull_size": 47796100,
+    "size_uncompressed": 113622016
   },
   {
     "tag": "8.3-swoole-alpine3.24",
@@ -572,24 +572,24 @@
     "version": "8.4",
     "variant": "cli",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:20:29Z",
-    "size": 196768927,
+    "built_at": "2026-12-31T04:30:31Z",
+    "size": 186761898,
     "critical": 1,
-    "high": 86,
-    "pull_size": 181658118,
-    "size_uncompressed": 559438336
+    "high": 87,
+    "pull_size": 181636630,
+    "size_uncompressed": 559443456
   },
   {
     "tag": "8.4-zts-trixie",
     "version": "8.4",
     "variant": "zts",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:25:56Z",
-    "size": 195760924,
+    "built_at": "2026-12-31T04:31:46Z",
+    "size": 186954784,
     "critical": 1,
-    "high": 86,
-    "pull_size": 181810723,
-    "size_uncompressed": 559636992
+    "high": 87,
+    "pull_size": 181788294,
+    "size_uncompressed": 559638528
   },
   {
     "tag": "8.4-swoole-trixie",
@@ -644,24 +644,24 @@
     "version": "8.4",
     "variant": "cli",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:20:15Z",
-    "size": 175367133,
+    "built_at": "2026-12-31T04:40:30Z",
+    "size": 173665130,
     "critical": 4,
-    "high": 115,
-    "pull_size": 169378547,
-    "size_uncompressed": 522906112
+    "high": 116,
+    "pull_size": 169379804,
+    "size_uncompressed": 522906624
   },
   {
     "tag": "8.4-zts-bookworm",
     "version": "8.4",
     "variant": "zts",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:26:10Z",
-    "size": 175488919,
+    "built_at": "2026-12-31T04:45:00Z",
+    "size": 182105359,
     "critical": 4,
-    "high": 115,
-    "pull_size": 169470554,
-    "size_uncompressed": 523117568
+    "high": 116,
+    "pull_size": 169472593,
+    "size_uncompressed": 523118080
   },
   {
     "tag": "8.4-swoole-bookworm",
@@ -716,24 +716,24 @@
     "version": "8.4",
     "variant": "cli",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:16:35Z",
-    "size": 43435871,
-    "pull_size": 43135812,
+    "built_at": "2026-12-31T04:36:38Z",
+    "size": 43444817,
+    "pull_size": 43535587,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 99354624
+    "size_uncompressed": 99355136
   },
   {
     "tag": "8.4-zts-alpine3.25",
     "version": "8.4",
     "variant": "zts",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:24:15Z",
-    "size": 48193468,
-    "pull_size": 48265197,
+    "built_at": "2026-12-31T04:44:19Z",
+    "size": 48674743,
+    "pull_size": 48673293,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 119676416
+    "size_uncompressed": 119676928
   },
   {
     "tag": "8.4-swoole-alpine3.25",
@@ -784,24 +784,24 @@
     "version": "8.4",
     "variant": "cli",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:23:23Z",
-    "size": 45618538,
+    "built_at": "2026-12-31T04:43:10Z",
+    "size": 45967656,
     "critical": 0,
     "high": 9,
-    "pull_size": 45616258,
-    "size_uncompressed": 99286528
+    "pull_size": 46023789,
+    "size_uncompressed": 99287040
   },
   {
     "tag": "8.4-zts-alpine3.24",
     "version": "8.4",
     "variant": "zts",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:25:36Z",
-    "size": 51148469,
+    "built_at": "2026-12-31T04:46:05Z",
+    "size": 51562738,
     "critical": 0,
     "high": 9,
-    "pull_size": 50728772,
-    "size_uncompressed": 119608320
+    "pull_size": 51150211,
+    "size_uncompressed": 119608832
   },
   {
     "tag": "8.4-swoole-alpine3.24",
@@ -856,24 +856,24 @@
     "version": "8.5",
     "variant": "cli",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:12:27Z",
-    "size": 187644645,
+    "built_at": "2026-12-31T04:32:54Z",
+    "size": 198212657,
     "critical": 1,
-    "high": 86,
-    "pull_size": 183632247,
-    "size_uncompressed": 573831168
+    "high": 87,
+    "pull_size": 183608017,
+    "size_uncompressed": 573836288
   },
   {
     "tag": "8.5-zts-trixie",
     "version": "8.5",
     "variant": "zts",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:12:24Z",
-    "size": 189559019,
+    "built_at": "2026-12-31T04:44:50Z",
+    "size": 199495916,
     "critical": 1,
-    "high": 86,
-    "pull_size": 183763345,
-    "size_uncompressed": 573902336
+    "high": 87,
+    "pull_size": 183742291,
+    "size_uncompressed": 573903360
   },
   {
     "tag": "8.5-swoole-trixie",
@@ -928,24 +928,24 @@
     "version": "8.5",
     "variant": "cli",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:10:37Z",
-    "size": 175662238,
+    "built_at": "2026-12-31T04:32:17Z",
+    "size": 182310978,
     "critical": 4,
-    "high": 115,
-    "pull_size": 171338305,
-    "size_uncompressed": 537389568
+    "high": 116,
+    "pull_size": 171338940,
+    "size_uncompressed": 537390080
   },
   {
     "tag": "8.5-zts-bookworm",
     "version": "8.5",
     "variant": "zts",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:20:00Z",
-    "size": 177607659,
+    "built_at": "2026-12-31T04:43:13Z",
+    "size": 177604694,
     "critical": 4,
-    "high": 115,
-    "pull_size": 171463544,
-    "size_uncompressed": 537456128
+    "high": 116,
+    "pull_size": 171461747,
+    "size_uncompressed": 537460736
   },
   {
     "tag": "8.5-swoole-bookworm",
@@ -1000,24 +1000,24 @@
     "version": "8.5",
     "variant": "cli",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:11:51Z",
-    "size": 44221048,
-    "pull_size": 44211515,
+    "built_at": "2026-12-31T04:36:59Z",
+    "size": 45000262,
+    "pull_size": 44609418,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 109229056
+    "size_uncompressed": 109229568
   },
   {
     "tag": "8.5-zts-alpine3.25",
     "version": "8.5",
     "variant": "zts",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:14:23Z",
-    "size": 50258515,
-    "pull_size": 50278379,
+    "built_at": "2026-12-31T04:37:36Z",
+    "size": 50563784,
+    "pull_size": 50661498,
     "critical": 0,
     "high": 3,
-    "size_uncompressed": 135874048
+    "size_uncompressed": 135874560
   },
   {
     "tag": "8.5-swoole-alpine3.25",
@@ -1068,24 +1068,24 @@
     "version": "8.5",
     "variant": "cli",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:14:52Z",
-    "size": 46693779,
+    "built_at": "2026-12-31T04:45:05Z",
+    "size": 47493154,
     "critical": 0,
     "high": 9,
-    "pull_size": 46742969,
-    "size_uncompressed": 109161472
+    "pull_size": 47105160,
+    "size_uncompressed": 109161984
   },
   {
     "tag": "8.5-zts-alpine3.24",
     "version": "8.5",
     "variant": "zts",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:23:29Z",
-    "size": 52794961,
+    "built_at": "2026-12-31T04:34:44Z",
+    "size": 53191993,
     "critical": 0,
     "high": 9,
-    "pull_size": 52800808,
-    "size_uncompressed": 135806464
+    "pull_size": 53195080,
+    "size_uncompressed": 135806976
   },
   {
     "tag": "8.5-swoole-alpine3.24",
@@ -1140,24 +1140,24 @@
     "version": "8.6",
     "variant": "cli",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:21:48Z",
-    "size": 200069501,
-    "pull_size": 184973586,
+    "built_at": "2026-12-31T04:34:46Z",
+    "size": 190774998,
+    "pull_size": 184951050,
     "critical": 1,
-    "high": 86,
-    "size_uncompressed": 577700352
+    "high": 87,
+    "size_uncompressed": 577700864
   },
   {
     "tag": "8.6-zts-trixie",
     "version": "8.6",
     "variant": "zts",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:13:44Z",
-    "size": 190884787,
-    "pull_size": 185053019,
+    "built_at": "2026-12-31T04:31:27Z",
+    "size": 190893297,
+    "pull_size": 185029777,
     "critical": 1,
-    "high": 86,
-    "size_uncompressed": 577767424
+    "high": 87,
+    "size_uncompressed": 577767936
   },
   {
     "tag": "8.6-swow-trixie",
@@ -1175,11 +1175,11 @@
     "version": "8.6",
     "variant": "cli",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:11:50Z",
-    "size": 178826093,
-    "pull_size": 172712566,
+    "built_at": "2026-12-31T04:34:37Z",
+    "size": 177037716,
+    "pull_size": 172712084,
     "critical": 4,
-    "high": 115,
+    "high": 116,
     "size_uncompressed": 541250048
   },
   {
@@ -1187,11 +1187,11 @@
     "version": "8.6",
     "variant": "zts",
     "distro": "bookworm",
-    "built_at": "2026-12-23T04:13:30Z",
-    "size": 177129244,
-    "pull_size": 172775705,
+    "built_at": "2026-12-31T04:33:01Z",
+    "size": 177099849,
+    "pull_size": 172775081,
     "critical": 4,
-    "high": 115,
+    "high": 116,
     "size_uncompressed": 541300224
   },
   {
@@ -1210,9 +1210,9 @@
     "version": "8.6",
     "variant": "cli",
     "distro": "alpine3.25",
-    "built_at": "2026-12-23T04:19:40Z",
-    "size": 45198550,
-    "pull_size": 45273193,
+    "built_at": "2026-12-31T04:36:11Z",
+    "size": 45564836,
+    "pull_size": 45665030,
     "critical": 0,
     "high": 3,
     "size_uncompressed": 110356480
@@ -1245,9 +1245,9 @@
     "version": "8.6",
     "variant": "cli",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:23:56Z",
-    "size": 47710017,
-    "pull_size": 47802211,
+    "built_at": "2026-12-31T04:36:13Z",
+    "size": 48175427,
+    "pull_size": 48191843,
     "critical": 0,
     "high": 9,
     "size_uncompressed": 110288896
@@ -1257,9 +1257,9 @@
     "version": "8.6",
     "variant": "zts",
     "distro": "alpine3.24",
-    "built_at": "2026-12-23T04:16:20Z",
-    "size": 54646252,
-    "pull_size": 54105246,
+    "built_at": "2026-12-31T04:39:34Z",
+    "size": 54426269,
+    "pull_size": 54509261,
     "critical": 0,
     "high": 9,
     "size_uncompressed": 137607168
