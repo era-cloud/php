@@ -1811,6 +1811,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -2528,6 +2533,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -3334,6 +3344,11 @@
         "version": "3.46.1-7+deb13u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "257.13-1~deb13u1"
@@ -4131,6 +4146,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -5518,6 +5538,11 @@
         "version": "3.46.1-7+deb13u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "257.13-1~deb13u1"
@@ -6319,6 +6344,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -6676,6 +6706,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -9825,6 +9860,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -10546,6 +10586,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -10903,6 +10948,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -11344,6 +11394,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -12145,6 +12200,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -13532,6 +13592,11 @@
         "version": "3.46.1-7+deb13u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "257.13-1~deb13u1"
@@ -14333,6 +14398,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -14690,6 +14760,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -17839,6 +17914,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -18560,6 +18640,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -18917,6 +19002,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -19358,6 +19448,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -20159,6 +20254,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -21546,6 +21646,11 @@
         "version": "3.46.1-7+deb13u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "257.13-1~deb13u1"
@@ -22347,6 +22452,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -22704,6 +22814,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -25853,6 +25968,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -26574,6 +26694,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -26931,6 +27056,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -27372,6 +27502,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -28173,6 +28308,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.40.1-2+deb12u2"
       },
@@ -29560,6 +29700,11 @@
         "version": "3.46.1-7+deb13u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "257.13-1~deb13u1"
@@ -30361,6 +30506,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -30718,6 +30868,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
@@ -36337,6 +36492,11 @@
         "version": "3.40.1-2+deb12u2"
       },
       {
+        "id": "CVE-2026-159452",
+        "package": "libsqlite3-0",
+        "version": "3.40.1-2+deb12u2"
+      },
+      {
         "id": "CVE-2026-16742",
         "package": "libsystemd0",
         "version": "252.39-1~deb12u2"
@@ -37666,6 +37826,11 @@
       },
       {
         "id": "CVE-2026-154740",
+        "package": "libsqlite3-0",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "id": "CVE-2026-159452",
         "package": "libsqlite3-0",
         "version": "3.46.1-7+deb13u2"
       },
