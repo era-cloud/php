@@ -64,11 +64,11 @@
     "version": "8.2",
     "variant": "swoole-rc",
     "distro": "trixie",
-    "built_at": "2026-12-23T04:33:03Z",
-    "size": 181401485,
-    "pull_size": 181379607,
+    "built_at": "2027-01-02T04:09:08Z",
+    "size": 181396443,
+    "pull_size": 181374551,
     "critical": 1,
-    "high": 86,
+    "high": 87,
     "size_uncompressed": 565059072
   },
   {
@@ -808,11 +808,11 @@
     "version": "8.4",
     "variant": "swoole",
     "distro": "alpine3.24",
-    "built_at": "2026-12-26T03:58:43Z",
-    "size": 49451232,
+    "built_at": "2027-01-02T04:09:32Z",
+    "size": 49862605,
     "critical": 0,
     "high": 9,
-    "pull_size": 49431489,
+    "pull_size": 49842861,
     "size_uncompressed": 112306688
   },
   {
